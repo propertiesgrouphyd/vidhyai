@@ -1,0 +1,128 @@
+{
+  "day": 54,
+  "courseDate": "2026-11-27",
+  "publishAt": "2026-11-27T06:00:00+05:30",
+  "title": "Structured Output and JSON Prompting",
+  "introduction": "In this lesson you will learn how to ask an AI to give you clear, machine‑readable answers such as JSON. Structured output makes it easy for software to use the information without extra work.",
+  "sections": [
+    {
+      "heading": "Why Structured Output Matters",
+      "subheading": "Making AI responses easy for programs to read",
+      "paragraphs": [
+        "When a program receives plain text it must guess the meaning, which can cause errors.",
+        "A predictable format like JSON lets the program pick out exact values quickly and safely."
+      ],
+      "example": {
+        "title": "Chatbot returning order details",
+        "content": "A shopping chatbot is asked: \"Give the order summary as JSON.\" The AI replies with {\"orderId\":123,\"total\":49.99,\"items\":[{\"name\":\"Book\",\"qty\":1}]} so the app can display the data directly."
+      }
+    },
+    {
+      "heading": "Basics of JSON",
+      "subheading": "Simple format for data exchange",
+      "paragraphs": [
+        "JSON stands for JavaScript Object Notation. It uses key‑value pairs inside curly braces.",
+        "Keys are strings, values can be numbers, strings, booleans, arrays or other objects."
+      ],
+      "example": {
+        "title": "Simple JSON for a person",
+        "content": "{ \"name\": \"Alice\", \"age\": 30, \"city\": \"London\" }"
+      }
+    },
+    {
+      "heading": "Defining Required Fields",
+      "subheading": "How to tell the AI exactly what you need",
+      "paragraphs": [
+        "List the fields you expect and describe their type in the prompt.",
+        "You can also ask the AI to omit any extra information that is not requested."
+      ],
+      "example": {
+        "title": "Requesting a weather report",
+        "content": "Prompt: \"Provide the weather as JSON with fields: date (string), temperatureC (number), condition (string).\" Expected reply: {\"date\":\"2026-11-29\",\"temperatureC\":22,\"condition\":\"Sunny\"}"
+      }
+    },
+    {
+      "heading": "Avoiding Ambiguity",
+      "subheading": "Clear instructions for reliable machine output",
+      "paragraphs": [
+        "Use precise wording and avoid open‑ended requests.",
+        "Specify the format, field names, and whether you want an array or a single object."
+      ],
+      "example": {
+        "title": "List vs. paragraph",
+        "content": "Bad prompt: \"Tell me the top three fruits.\" AI may write a paragraph.\nGood prompt: \"List the top three fruits as a JSON array called fruits.\" AI replies: {\"fruits\":[\"Apple\",\"Banana\",\"Mango\"]}"
+      }
+    }
+  ],
+  "practice": {
+    "title": "Create a JSON Prompt",
+    "instruction": "Write a short prompt that asks the AI to give you a JSON object with the fields name (string), age (number), and city (string)."
+  },
+  "keyTakeaways": [
+    "Structured output lets software read AI answers without extra parsing.",
+    "JSON is a simple, widely used format that uses key‑value pairs inside braces.",
+    "Clearly list required fields and format in your prompt to reduce ambiguity."
+  ],
+  "mcqs": [
+    {
+      "question": "Why is structured output, such as JSON, important for software programs?",
+      "options": [
+        "It lets programs read exact values without extra parsing.",
+        "It makes the text look more colorful.",
+        "It reduces the size of the data sent over the network.",
+        "It automatically encrypts the information."
+      ],
+      "answer": 0,
+      "explanation": "A predictable format like JSON allows programs to pick out required fields directly, avoiding guesswork and parsing errors."
+    },
+    {
+      "question": "Which of the following is a correctly formed JSON key‑value pair?",
+      "options": [
+        "name: \"Bob\"",
+        "\"age\": 25",
+        "30: \"thirty\"",
+        "name = \"Bob\""
+      ],
+      "answer": 1,
+      "explanation": "In JSON, keys must be strings in double quotes, followed by a colon and a value; \"age\": 25 follows this rule."
+    },
+    {
+      "question": "In the weather report prompt example, what data type is specified for the field \"temperatureC\"?",
+      "options": [
+        "String",
+        "Boolean",
+        "Number",
+        "Array"
+      ],
+      "answer": 2,
+      "explanation": "The prompt says temperatureC (number), so the expected value type is a numeric value."
+    },
+    {
+      "question": "Which instruction best avoids ambiguity when asking an AI to list items?",
+      "options": [
+        "Give me three fruits.",
+        "List the top three fruits as a JSON array called fruits.",
+        "Tell me about fruits.",
+        "Write a paragraph about apples."
+      ],
+      "answer": 1,
+      "explanation": "Specifying the format, field name, and that an array is required removes ambiguity and guides the AI to produce structured output."
+    },
+    {
+      "question": "Which JSON snippet correctly represents an array of two book objects?",
+      "options": [
+        "{\"books\": [{\"title\":\"Book1\",\"qty\":1},{\"title\":\"Book2\",\"qty\":2}]}",
+        "{\"books\": [\"title\":\"Book1\",\"title\":\"Book2\"]}",
+        "{\"books\": {\"title\":\"Book1\",\"title\":\"Book2\"}}",
+        "{\"books\": [\"Book1\",\"Book2\"]}"
+      ],
+      "answer": 0,
+      "explanation": "An array of objects is written with square brackets containing each object; option 0 follows this syntax."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
