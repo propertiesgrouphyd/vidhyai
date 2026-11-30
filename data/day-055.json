@@ -1,0 +1,128 @@
+{
+  "day": 55,
+  "courseDate": "2026-11-28",
+  "publishAt": "2026-11-28T06:00:00+05:30",
+  "title": "Prompt Chaining and Multi-Step AI Workflows",
+  "introduction": "In this lesson you will learn how to split a complex AI request into several connected prompts. By linking small steps, you gain more control and better results.",
+  "sections": [
+    {
+      "heading": "Understanding Prompt Chaining",
+      "subheading": "Linking prompts to build complex answers",
+      "paragraphs": [
+        "Prompt chaining means using the output of one prompt as the input for the next one. It turns one big request into a series of simple requests.",
+        "Each step can be checked or refined before moving on, which reduces errors and improves clarity."
+      ],
+      "example": {
+        "title": "Chatbot that plans a trip",
+        "content": "First prompt asks the AI to list travel destinations based on user interests. The second prompt takes that list and asks for a 3‑day itinerary for the chosen destination. The final prompt requests a budget summary using the itinerary details."
+      }
+    },
+    {
+      "heading": "Decomposing Tasks",
+      "subheading": "Splitting a big problem into smaller steps",
+      "paragraphs": [
+        "Large tasks can be overwhelming for a single prompt. Breaking them into stages makes the problem easier to manage.",
+        "Think of each stage as a small puzzle piece that fits together to complete the whole picture."
+      ],
+      "example": {
+        "title": "Summarizing a long article",
+        "content": "Step 1: Ask the AI to extract the main headings from the article. Step 2: Use those headings to request a brief summary for each section. Step 3: Combine the section summaries into a final concise overview."
+      }
+    },
+    {
+      "heading": "Connecting Outputs to Inputs",
+      "subheading": "How one prompt's result becomes the next prompt's input",
+      "paragraphs": [
+        "After a prompt finishes, its answer can be copied directly into the next prompt. This creates a smooth data flow called a pipeline.",
+        "You can also edit or format the output before passing it on, giving you extra control over the final result."
+      ],
+      "example": {
+        "title": "Generating a product description and a tagline",
+        "content": "Prompt 1: Provide a detailed description of a new smartwatch. Prompt 2: Take the description and ask the AI to create a catchy tagline that highlights its main feature."
+      }
+    },
+    {
+      "heading": "Choosing Prompt Chaining",
+      "subheading": "Situations where chaining works better than a single prompt",
+      "paragraphs": [
+        "When the task requires multiple types of information, such as facts, analysis, and formatting, chaining keeps each part focused.",
+        "If you need to verify or refine results at each stage, chaining lets you intervene before moving forward."
+      ],
+      "example": {
+        "title": "Creating a lesson plan",
+        "content": "Step 1: Ask the AI to list learning objectives for a topic. Step 2: Use those objectives to generate activities. Step 3: Request an assessment quiz based on the activities."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Design a Two‑Step Prompt",
+    "instruction": "Write two short prompts that work together to turn a list of ingredients into a simple recipe. First prompt should ask for a dish idea, and the second should ask for step‑by‑step cooking instructions using that dish."
+  },
+  "keyTakeaways": [
+    "Prompt chaining breaks a big request into manageable steps.",
+    "Each stage can use the previous output as its input, creating a clear workflow.",
+    "Chaining is useful when you need control, verification, or different types of output in one overall task."
+  ],
+  "mcqs": [
+    {
+      "question": "What does \"prompt chaining\" mean in AI workflows?",
+      "options": [
+        "Using the output of one prompt as the input for the next prompt",
+        "Running several prompts at the same time",
+        "Repeating the same prompt until the answer is perfect",
+        "Combining many prompts into one long request"
+      ],
+      "answer": 0,
+      "explanation": "Prompt chaining links prompts sequentially, so the result of one becomes the input for the following one."
+    },
+    {
+      "question": "Why is it useful to check or refine each step in a prompt chain?",
+      "options": [
+        "It makes the whole process faster",
+        "It reduces errors and improves clarity",
+        "It saves the number of tokens used",
+        "It allows the AI to learn new facts automatically"
+      ],
+      "answer": 1,
+      "explanation": "Reviewing each step lets you catch mistakes early, leading to clearer and more accurate final results."
+    },
+    {
+      "question": "In the trip‑planning example, what is the main task of the second prompt?",
+      "options": [
+        "List travel destinations based on user interests",
+        "Generate a catchy tagline for the trip",
+        "Create a 3‑day itinerary for the chosen destination",
+        "Provide a budget summary using itinerary details"
+      ],
+      "answer": 2,
+      "explanation": "The second prompt takes the destination list and asks the AI to design a detailed 3‑day itinerary."
+    },
+    {
+      "question": "What term describes the smooth flow of data when one prompt’s result is fed directly into the next?",
+      "options": [
+        "Loop",
+        "Buffer",
+        "Cache",
+        "Pipeline"
+      ],
+      "answer": 3,
+      "explanation": "A pipeline is the name given to the continuous transfer of output from one prompt to the input of the next."
+    },
+    {
+      "question": "According to the lesson, when is prompt chaining preferred over using a single prompt?",
+      "options": [
+        "When the task is very short and simple",
+        "When the task needs multiple types of information and verification at each stage",
+        "When you want the AI to guess the answer without guidance",
+        "When you have unlimited time to wait for results"
+      ],
+      "answer": 1,
+      "explanation": "Chaining is useful for complex tasks that require facts, analysis, formatting, and the chance to check or refine each part before moving on."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
