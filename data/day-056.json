@@ -1,0 +1,147 @@
+{
+  "day": 56,
+  "courseDate": "2026-11-29",
+  "publishAt": "2026-11-29T06:00:00+05:30",
+  "title": "Managing Context in Long AI Conversations",
+  "introduction": "In long chats, AI can lose track of important details. Learning how to manage conversation context helps you get accurate and useful responses every time.",
+  "sections": [
+    {
+      "heading": "What is Conversational Context?",
+      "subheading": "How AI remembers the chat",
+      "paragraphs": [
+        "Conversational context is the information from earlier messages that the AI uses to understand the current request.",
+        "It includes facts, preferences, and instructions you have already given.",
+        "The AI treats this context as the background for new replies."
+      ],
+      "example": {
+        "title": "Simple Context Example",
+        "content": "You tell the AI, \"I love Italian food,\" and later ask, \"What should I cook tonight?\" The AI remembers your preference and suggests a pasta dish."
+      }
+    },
+    {
+      "heading": "The Context Window Limit",
+      "subheading": "Why AI can only see part of the conversation",
+      "paragraphs": [
+        "AI models have a fixed size called the context window, which limits how many words they can consider at once.",
+        "When a conversation gets very long, the earliest messages may fall outside this window and be forgotten.",
+        "This can cause the AI to repeat questions or miss important details."
+      ],
+      "example": {
+        "title": "Window Overflow Example",
+        "content": "After 30 exchanges, the AI no longer remembers that you are planning a birthday party, so it asks again about the date."
+      }
+    },
+    {
+      "heading": "Organizing Information in Long Chats",
+      "subheading": "Techniques to keep important details visible",
+      "paragraphs": [
+        "Use numbered lists or bullet points to highlight key facts early in the conversation.",
+        "Periodically restate critical requirements before adding new topics.",
+        "Create a short \"summary block\" that you copy‑paste whenever the context window is reset."
+      ],
+      "example": {
+        "title": "Summary Block Example",
+        "content": "You write: \"Summary: 1) Budget $500, 2) Need a gift for a 10‑year‑old, 3) Preference for outdoor toys.\" Then you add new questions after this block."
+      }
+    },
+    {
+      "heading": "Separating Permanent Requirements from Temporary Instructions",
+      "subheading": "How to tell the AI what stays and what changes",
+      "paragraphs": [
+        "Permanent requirements are facts you want the AI to keep throughout the session, like \"Use metric units\".",
+        "Temporary instructions are short‑term directions, such as \"Now focus on the budget only\".",
+        "State permanent rules at the start and repeat them only when the context is refreshed."
+      ],
+      "example": {
+        "title": "Permanent vs Temporary Example",
+        "content": "You say, \"Always give answers in simple language (permanent). Now, list three cheap toys (temporary).\""
+      }
+    },
+    {
+      "heading": "Tips to Reduce Confusion in Long Workflows",
+      "subheading": "Practical habits for clear communication",
+      "paragraphs": [
+        "Label each new request with a clear purpose, e.g., \"Step 2: Choose colors\".",
+        "Ask the AI to confirm what it remembers before moving on.",
+        "If the AI seems confused, provide a brief recap of the most recent points."
+      ],
+      "example": {
+        "title": "Clarifying Step Example",
+        "content": "You write, \"Step 3: Suggest packaging ideas. To recap, we have a $500 budget and need a gift for a 10‑year‑old.\""
+      }
+    }
+  ],
+  "practice": {
+    "title": "Practice: Summarize and Restate",
+    "instruction": "Write a short summary (one sentence) of the main facts you want the AI to keep, then add a temporary instruction. Keep the whole text under three sentences."
+  },
+  "keyTakeaways": [
+    "Conversational context is the memory the AI uses to answer new questions.",
+    "The AI can only consider a limited number of words, so old messages may be forgotten.",
+    "Organize key details with lists or a summary block to keep them in view.",
+    "Separate permanent rules from temporary requests and restate permanent ones when needed.",
+    "Regularly recap and label steps to avoid confusion in long conversations."
+  ],
+  "mcqs": [
+    {
+      "question": "What does \"conversational context\" refer to in AI chats?",
+      "options": [
+        "The AI's internal algorithm for generating text.",
+        "The information from earlier messages that the AI uses to understand the current request.",
+        "The hardware specifications of the server running the AI.",
+        "The user's internet connection speed."
+      ],
+      "answer": 1,
+      "explanation": "Conversational context is the earlier information the AI uses as background to answer the current question."
+    },
+    {
+      "question": "Why might an AI forget details after many exchanges?",
+      "options": [
+        "The context window limit causes older messages to be dropped.",
+        "The AI intentionally ignores earlier messages.",
+        "The user changes the language setting.",
+        "The AI resets after each question."
+      ],
+      "answer": 0,
+      "explanation": "AI models have a fixed-size context window; when the conversation exceeds it, the oldest messages fall outside the window and are forgotten."
+    },
+    {
+      "question": "Which technique helps keep important facts visible in a long conversation?",
+      "options": [
+        "Using emojis to highlight points.",
+        "Writing a short \"summary block\" and copying it when needed.",
+        "Sending each fact in a separate chat window.",
+        "Changing the AI's temperature setting."
+      ],
+      "answer": 1,
+      "explanation": "A summary block lists key facts and can be re‑pasted whenever the context window is refreshed, keeping those details in view."
+    },
+    {
+      "question": "How should permanent requirements be handled compared to temporary instructions?",
+      "options": [
+        "State permanent rules at the start and repeat them only when the context is refreshed.",
+        "Mention permanent rules every time you ask a new question.",
+        "Treat permanent and temporary instructions the same way.",
+        "Never mention permanent rules; the AI will infer them."
+      ],
+      "answer": 0,
+      "explanation": "Permanent requirements are set once at the beginning and only restated when the context is reset, while temporary instructions are given for the current step only."
+    },
+    {
+      "question": "What is a good habit to avoid confusion when the conversation has many steps?",
+      "options": [
+        "Use vague language so the AI can guess your intent.",
+        "Label each new request with a clear purpose and ask the AI to confirm what it remembers.",
+        "Avoid recapping previous points.",
+        "Send all instructions in one long paragraph without breaks."
+      ],
+      "answer": 1,
+      "explanation": "Labeling steps clearly and asking the AI to confirm its memory helps keep the workflow organized and reduces misunderstandings."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
