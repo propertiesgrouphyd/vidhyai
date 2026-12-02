@@ -1,0 +1,140 @@
+{
+  "day": 57,
+  "courseDate": "2026-11-30",
+  "publishAt": "2026-11-30T06:00:00+05:30",
+  "title": "Designing Reasoning-Oriented Tasks for AI",
+  "introduction": "Learning how to structure a task so an AI can reason step‑by‑step makes the result more reliable and easier to check.",
+  "sections": [
+    {
+      "heading": "Break Problems into Logical Stages",
+      "subheading": "Splitting a complex request into clear steps helps the AI follow a plan",
+      "paragraphs": [
+        "Start by describing the overall goal. Then list the major stages needed to reach that goal. Each stage should be a simple, concrete action.",
+        "Clear stages let the AI show its work and let you see where a mistake might happen."
+      ],
+      "example": {
+        "title": "Planning a Weekend Trip",
+        "content": "Stage 1: Choose a destination. Stage 2: Find travel dates. Stage 3: List required bookings. Stage 4: Create a budget. The AI can output each stage separately before giving the final itinerary."
+      }
+    },
+    {
+      "heading": "Ask the AI to Identify Assumptions",
+      "subheading": "Make hidden beliefs explicit before solving",
+      "paragraphs": [
+        "Ask the AI to list any assumptions it is making about the problem. This reveals gaps such as missing data or unclear definitions.",
+        "Knowing the assumptions lets you correct them or provide extra information."
+      ],
+      "example": {
+        "title": "Estimating Project Cost",
+        "content": "The AI is asked: \"What assumptions are you making about labor rates, material prices, and project scope?\" It replies with a list that can be reviewed and updated."
+      }
+    },
+    {
+      "heading": "Compare Alternatives Systematically",
+      "subheading": "Guide the AI to weigh different options side by side",
+      "paragraphs": [
+        "After the AI has generated possible solutions, request a comparison table that lists pros, cons, and trade‑offs for each option.",
+        "A structured comparison makes the decision transparent and easier to justify."
+      ],
+      "example": {
+        "title": "Choosing a Cloud Provider",
+        "content": "The AI lists three providers and creates a table showing cost, performance, and support for each, then highlights the best fit based on the criteria."
+      }
+    },
+    {
+      "heading": "Use Intermediate Checks",
+      "subheading": "Verify each step before moving to the next",
+      "paragraphs": [
+        "Insert a verification request after every major stage. Ask the AI to confirm that the output meets the required format or criteria.",
+        "If a check fails, you can ask the AI to redo that stage without restarting the whole task."
+      ],
+      "example": {
+        "title": "Writing a Research Summary",
+        "content": "After drafting the outline, the AI is asked: \"Does the outline cover background, method, results, and conclusion?\" Once confirmed, it proceeds to write each section."
+      }
+    },
+    {
+      "heading": "Recognize Possible Errors in Reasoning",
+      "subheading": "Even checked steps can contain hidden mistakes",
+      "paragraphs": [
+        "Explain that the AI may still make logical errors or overlook edge cases. Encourage a final review that looks for consistency and completeness.",
+        "A short audit checklist can catch these issues before the answer is used."
+      ],
+      "example": {
+        "title": "Calculating Loan Payments",
+        "content": "The AI provides the formula and result, then you ask: \"Check if the interest rate was applied monthly and if the term matches the number of payments.\""
+      }
+    }
+  ],
+  "practice": {
+    "title": "Write a Reasoning Task Prompt",
+    "instruction": "Create a short prompt for an AI to plan a small garden. Include (1) a list of logical stages, (2) a request to state any assumptions, (3) a request to compare at least two plant options, and (4) a check that the final plan fits a given space."
+  },
+  "keyTakeaways": [
+    "Breaking a problem into clear stages guides the AI and makes errors easier to spot",
+    "Explicitly asking for assumptions uncovers hidden information that may affect the answer",
+    "Comparing alternatives in a structured way helps you see trade‑offs and choose the best solution"
+  ],
+  "mcqs": [
+    {
+      "question": "Why is breaking a problem into clear logical stages useful when prompting an AI?",
+      "options": [
+        "It lets the AI show its work and makes it easy to spot where a mistake occurs.",
+        "It reduces the total number of tokens the AI needs to generate.",
+        "It guarantees the AI will produce the correct final answer.",
+        "It allows the AI to skip steps it finds unnecessary."
+      ],
+      "answer": 0,
+      "explanation": "Clear stages let the AI display each step, so you can see and correct any errors before moving on."
+    },
+    {
+      "question": "What is the main purpose of asking an AI to list its assumptions before solving a problem?",
+      "options": [
+        "To speed up the AI's computation.",
+        "To reveal gaps such as missing data or unclear definitions.",
+        "To hide the AI's internal reasoning from the user.",
+        "To reduce the number of steps needed in the solution."
+      ],
+      "answer": 1,
+      "explanation": "Listing assumptions makes hidden beliefs explicit, allowing you to fill missing information or clarify definitions."
+    },
+    {
+      "question": "When the AI creates a comparison table of alternatives, which of the following does the table typically include?",
+      "options": [
+        "Only the cost of each option.",
+        "A random list of features without any order.",
+        "Pros, cons, and trade‑offs for each option.",
+        "The AI's personal preference for each option."
+      ],
+      "answer": 2,
+      "explanation": "A systematic comparison table lists the advantages, disadvantages, and trade‑offs, making the decision transparent."
+    },
+    {
+      "question": "What is an advantage of inserting an intermediate verification request after each major stage?",
+      "options": [
+        "It eliminates the need to ask for assumptions later.",
+        "It automatically corrects any errors without user input.",
+        "It reduces the overall length of the final answer.",
+        "It lets you ask the AI to redo only the failed stage without restarting the whole task."
+      ],
+      "answer": 3,
+      "explanation": "Verification after a stage allows you to correct that specific part without having to repeat earlier work."
+    },
+    {
+      "question": "Why should a final audit checklist be used even after all intermediate checks have passed?",
+      "options": [
+        "To catch hidden logical errors or edge cases that earlier checks might miss.",
+        "To speed up the AI's processing time.",
+        "To replace the need for asking the AI to state its assumptions.",
+        "To ensure the AI uses the shortest possible solution."
+      ],
+      "answer": 0,
+      "explanation": "A final review looks for consistency and completeness, catching mistakes that can slip through earlier checks."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
