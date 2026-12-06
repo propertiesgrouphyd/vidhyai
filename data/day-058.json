@@ -1,0 +1,141 @@
+{
+  "day": 58,
+  "courseDate": "2026-12-01",
+  "publishAt": "2026-12-01T06:00:00+05:30",
+  "title": "Self-Checking, Critique and Verification Prompts",
+  "introduction": "Learning how to ask AI to review its own output helps catch missing details, contradictions, and formatting errors, making the results more reliable.",
+  "sections": [
+    {
+      "heading": "Understanding Self-Checking",
+      "subheading": "Why ask the model to evaluate its answer",
+      "paragraphs": [
+        "Self‑checking means prompting the AI to look at its own response and point out possible problems.",
+        "It adds an extra safety layer but does not guarantee perfect accuracy."
+      ],
+      "example": {
+        "title": "Simple Self‑Check Prompt",
+        "content": "After answering a math question, ask: \"Check if any steps are missing or incorrect in your solution.\""
+      }
+    },
+    {
+      "heading": "Building a Requirement Checklist",
+      "subheading": "List the exact items you expect in the output",
+      "paragraphs": [
+        "Write down each piece of information, format, or rule the answer must follow.",
+        "Include these points in a checklist that the AI can refer to when reviewing its work."
+      ],
+      "example": {
+        "title": "Checklist for a Travel Plan",
+        "content": "1. Destination name 2. Travel dates 3. Budget range 4. Suggested activities"
+      }
+    },
+    {
+      "heading": "Detecting Missing Information",
+      "subheading": "Spot gaps and contradictions in the response",
+      "paragraphs": [
+        "Ask the model to compare its answer against the checklist and note any missing items.",
+        "If the answer contains conflicting statements, request clarification."
+      ],
+      "example": {
+        "title": "Missing Details Example",
+        "content": "If a recipe lacks the cooking temperature, the AI should say: \"The temperature is missing; please add it.\""
+      }
+    },
+    {
+      "heading": "Requesting Alternative Answers or Critiques",
+      "subheading": "Getting different perspectives on the same question",
+      "paragraphs": [
+        "After the first answer, ask the AI to provide another solution or a brief critique.",
+        "This helps you see strengths and weaknesses of the original response."
+      ],
+      "example": {
+        "title": "Alternative Solution Prompt",
+        "content": "\"Provide a different way to solve this problem and explain why it might be better.\""
+      }
+    },
+    {
+      "heading": "Limits of AI Self‑Verification",
+      "subheading": "When self‑checks cannot guarantee truth",
+      "paragraphs": [
+        "The model can only evaluate based on its training data and the prompt it receives.",
+        "It may miss subtle errors or hallucinate corrections, so human review is still needed."
+      ],
+      "example": {
+        "title": "Hallucination Warning",
+        "content": "The AI might claim a source exists when it does not; always verify external references yourself."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Write Your Own Self‑Check Prompt",
+    "instruction": "Choose a simple question (e.g., \"What are the benefits of drinking water?\") and write a prompt that asks the AI to check its answer for missing points, contradictions, and proper formatting."
+  },
+  "keyTakeaways": [
+    "Self‑checking adds a safety layer but is not a substitute for human review.",
+    "A clear checklist helps the AI know exactly what to look for in its own output.",
+    "Ask for alternative answers or critiques to uncover hidden issues.",
+    "Remember that AI can still make mistakes; always verify critical information."
+  ],
+  "mcqs": [
+    {
+      "question": "What does \"self‑checking\" mean in the context of AI prompts?",
+      "options": [
+        "Asking the AI to evaluate its own response for possible problems.",
+        "Asking the AI to generate new content unrelated to the original question.",
+        "Having a human review the AI output instead of the AI itself.",
+        "Training the model on new data during the conversation."
+      ],
+      "answer": 0,
+      "explanation": "Self‑checking is when the AI looks at its own answer and points out missing steps, errors, or contradictions."
+    },
+    {
+      "question": "Which of the following is a key benefit of providing a checklist to the AI when asking it to self‑verify?",
+      "options": [
+        "It guarantees the answer will be completely error‑free.",
+        "It tells the AI exactly what items to look for in its output.",
+        "It removes the need for any human review.",
+        "It makes the AI generate longer, more detailed responses."
+      ],
+      "answer": 1,
+      "explanation": "A clear checklist lists the required pieces of information, so the AI knows what to check for."
+    },
+    {
+      "question": "If an AI‑generated recipe omits the cooking temperature, what should the AI say according to the lesson's example?",
+      "options": [
+        "The recipe is perfect as is.",
+        "I cannot provide temperature.",
+        "The temperature is missing; please add it.",
+        "The temperature is optional."
+      ],
+      "answer": 2,
+      "explanation": "The lesson shows the AI should point out the missing temperature and ask for it to be added."
+    },
+    {
+      "question": "Which statement best describes a limitation of AI self‑verification?",
+      "options": [
+        "The AI can always detect subtle logical errors.",
+        "The AI may hallucinate corrections or miss subtle errors.",
+        "The AI never needs human oversight.",
+        "The AI can verify external references automatically."
+      ],
+      "answer": 1,
+      "explanation": "Self‑verification relies on the model's training and prompt; it can miss errors or invent false corrections."
+    },
+    {
+      "question": "How does asking for an alternative solution or critique improve the quality of AI output?",
+      "options": [
+        "It forces the AI to repeat the same answer.",
+        "It shortens the response length.",
+        "It eliminates the need for a checklist.",
+        "It reveals strengths and weaknesses of the original response."
+      ],
+      "answer": 3,
+      "explanation": "Getting another solution or a critique shows where the first answer is strong or weak, helping to uncover hidden issues."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
