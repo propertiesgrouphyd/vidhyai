@@ -1,0 +1,130 @@
+{
+  "day": 59,
+  "courseDate": "2026-12-02",
+  "publishAt": "2026-12-02T06:00:00+05:30",
+  "title": "Prompt Evaluation and Testing",
+  "introduction": "Evaluating prompts helps you know if a prompt works reliably, not just by chance. Systematic testing shows strengths and weaknesses, leading to better AI interactions.",
+  "sections": [
+    {
+      "heading": "Why Evaluate Prompts?",
+      "subheading": "Understanding the need for systematic testing",
+      "paragraphs": [
+        "A prompt that gives a good answer once may fail later. Testing reveals whether the result is consistent.",
+        "Regular evaluation builds confidence that the prompt will behave as expected in real use."
+      ],
+      "example": {
+        "title": "Chatbot greeting test",
+        "content": "You ask a chatbot, \"Say hello in a friendly tone.\" Test it several times. If the responses vary widely, the prompt needs refinement."
+      }
+    },
+    {
+      "heading": "Creating Test Cases for Prompts",
+      "subheading": "Designing inputs and expected outputs",
+      "paragraphs": [
+        "A test case pairs a specific input with the answer you expect. Write clear, concrete inputs that cover different scenarios.",
+        "Having many test cases lets you see how the prompt handles edge cases and normal use."
+      ],
+      "example": {
+        "title": "Weather query test case",
+        "content": "Prompt: \"Give a brief weather forecast for tomorrow in London.\" Expected output: a short sentence with temperature range and chance of rain. Run the prompt with this input and compare."
+      }
+    },
+    {
+      "heading": "Measuring Consistency and Accuracy",
+      "subheading": "Checking if the prompt gives stable results",
+      "paragraphs": [
+        "Run the same test case multiple times. Consistent answers indicate reliability, while large variations signal instability.",
+        "Accuracy means the answer matches the expected information. Compare the actual output to the expected answer word by word."
+      ],
+      "example": {
+        "title": "Math calculation prompt",
+        "content": "Prompt: \"Calculate 23 multiplied by 7.\" Expected output: \"161.\" Run it five times. If any run returns a different number, the prompt is not consistent."
+      }
+    },
+    {
+      "heading": "Analyzing Failures and Improving Prompts",
+      "subheading": "Finding patterns in wrong answers",
+      "paragraphs": [
+        "When a test fails, note what went wrong: missing detail, wrong format, or unrelated response. Look for common reasons across failures.",
+        "Use the findings to edit the prompt—add clarifications, constraints, or examples—to reduce future errors."
+      ],
+      "example": {
+        "title": "Ambiguous instruction failure",
+        "content": "Prompt: \"Summarize the article.\" Without specifying length, the model sometimes gives a one‑sentence summary and other times a long paragraph. Adding \"in three sentences\" fixes the issue."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Write a simple test case",
+    "instruction": "Pick a prompt you have used before. Create two different inputs for it, write down the answer you expect for each, run the prompt, and note whether the actual answers match your expectations."
+  },
+  "keyTakeaways": [
+    "Systematic testing shows whether a prompt is reliable, not just lucky.",
+    "A test case includes a clear input and a defined expected output.",
+    "Running the same test repeatedly checks consistency and stability.",
+    "Analyzing failed cases helps you spot patterns and improve the prompt.",
+    "Improving prompts based on evidence is more effective than relying on intuition."
+  ],
+  "mcqs": [
+    {
+      "question": "Why is systematic testing of prompts important?",
+      "options": [
+        "It shows whether the prompt gives consistent results over time.",
+        "It makes the prompt look more impressive to users.",
+        "It reduces the number of tokens the model uses.",
+        "It speeds up the model's response time."
+      ],
+      "answer": 0,
+      "explanation": "Systematic testing reveals if a prompt works reliably, not just by chance."
+    },
+    {
+      "question": "What two components make up a proper test case for a prompt?",
+      "options": [
+        "Only the input text.",
+        "Only the expected output.",
+        "Both a specific input and the expected output.",
+        "Neither input nor expected output."
+      ],
+      "answer": 2,
+      "explanation": "A test case pairs a concrete input with the answer you expect, allowing you to compare results."
+    },
+    {
+      "question": "In the math calculation example, what signaled that the prompt was inconsistent?",
+      "options": [
+        "The model returned the same number each time.",
+        "The model returned different numbers across runs.",
+        "The response time became slower.",
+        "The output included extra explanations."
+      ],
+      "answer": 1,
+      "explanation": "If any run returns a different number, the prompt is not consistent."
+    },
+    {
+      "question": "How can you fix failures caused by ambiguous instructions like \"Summarize the article\"?",
+      "options": [
+        "Add clarifications such as a required length.",
+        "Increase the model's temperature setting.",
+        "Insert emojis to guide tone.",
+        "Make the prompt shorter."
+      ],
+      "answer": 0,
+      "explanation": "Providing clear constraints (e.g., \"in three sentences\") removes ambiguity and stabilizes output."
+    },
+    {
+      "question": "Which practice helps you discover patterns in wrong answers?",
+      "options": [
+        "Ignore the failures and keep using the prompt.",
+        "Note what went wrong for each failed test.",
+        "Switch to a larger language model.",
+        "Generate random prompts without analysis."
+      ],
+      "answer": 1,
+      "explanation": "Recording details of each failure lets you see common reasons and improve the prompt."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
