@@ -1,0 +1,128 @@
+{
+  "day": 60,
+  "courseDate": "2026-12-03",
+  "publishAt": "2026-12-03T06:00:00+05:30",
+  "title": "Building a Prompt Engineering Project",
+  "introduction": "In this lesson you will learn how to design, test, and improve a complete prompt system for a real task. The skills help you create reliable AI workflows that produce the right output every time.",
+  "sections": [
+    {
+      "heading": "Define the Project Goal",
+      "subheading": "Identify the real task the AI will perform",
+      "paragraphs": [
+        "Start by stating the exact problem you want the AI to solve. A clear goal guides all later decisions.",
+        "A well‑defined goal makes it easier to measure success and spot errors later."
+      ],
+      "example": {
+        "title": "Goal Definition Example",
+        "content": "You want an AI to turn customer emails into a short response draft and a priority tag."
+      }
+    },
+    {
+      "heading": "Create Structured Instructions",
+      "subheading": "Write clear steps and required fields for the AI",
+      "paragraphs": [
+        "Break the task into simple steps and list the information the AI must return.",
+        "Use consistent wording so the model understands each part of the request."
+      ],
+      "example": {
+        "title": "Structured Prompt Example",
+        "content": "Instruction: Summarize the input text in 3 bullet points and output a JSON with keys \"summary\" and \"keywords\"."
+      }
+    },
+    {
+      "heading": "Add Constraints and Output Format",
+      "subheading": "Limit the AI response and specify the exact format",
+      "paragraphs": [
+        "Set limits such as word count or response length to keep output manageable.",
+        "State the exact format, for example a JSON object, so downstream tools can read it easily."
+      ],
+      "example": {
+        "title": "Constraint Example",
+        "content": "Constraint: Do not exceed 150 words. Output format: {\"summary\": \"...\", \"keywords\": [\"...\", \"...\"]}."
+      }
+    },
+    {
+      "heading": "Test and Refine the Workflow",
+      "subheading": "Run multiple cases and handle errors",
+      "paragraphs": [
+        "Try the prompt with different inputs, from short to long, to see how the AI behaves.",
+        "If the output is wrong or extra, add validation steps or adjust constraints to fix it."
+      ],
+      "example": {
+        "title": "Testing Example",
+        "content": "Test with a short email and a long email. If the AI returns extra text, add a validation step to trim the output."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Prompt Draft Exercise",
+    "instruction": "Write a prompt that asks the AI to extract the date, amount, and vendor from a receipt text and return the data as a JSON object."
+  },
+  "keyTakeaways": [
+    "A clear project goal guides the whole prompt design process.",
+    "Structured instructions and explicit output formats reduce ambiguity.",
+    "Testing with varied inputs and adding validation helps catch and fix failures."
+  ],
+  "mcqs": [
+    {
+      "question": "Why is defining a clear project goal important before writing a prompt?",
+      "options": [
+        "It helps choose the AI model to use",
+        "It guides later design decisions and lets you measure success",
+        "It reduces the number of tokens needed",
+        "It makes the prompt shorter"
+      ],
+      "answer": 1,
+      "explanation": "A clear goal tells you what the AI should do, which shapes the prompt structure and provides a way to check if the output is correct."
+    },
+    {
+      "question": "What is the main benefit of listing required fields and using consistent wording in a structured instruction?",
+      "options": [
+        "It helps the model understand each part and return the expected data",
+        "It makes the prompt easier for humans to read",
+        "It reduces the cost of API calls",
+        "It guarantees 100% accuracy"
+      ],
+      "answer": 0,
+      "explanation": "Consistent wording and explicit fields reduce ambiguity, so the model knows exactly what information to produce."
+    },
+    {
+      "question": "Which of the following is an example of a constraint that can be added to a prompt?",
+      "options": [
+        "Summarize the input in 3 bullet points",
+        "Use a friendly tone",
+        "Do not exceed 150 words",
+        "Include emojis in the response"
+      ],
+      "answer": 2,
+      "explanation": "A constraint limits the response, such as a maximum word count, ensuring the output stays within desired bounds."
+    },
+    {
+      "question": "During testing, the AI sometimes adds extra explanatory text before the JSON output. Which step best fixes this problem?",
+      "options": [
+        "Increase the temperature setting",
+        "Add a validation step that trims any text before the JSON",
+        "Ask the AI to write a poem",
+        "Reduce the number of test cases"
+      ],
+      "answer": 1,
+      "explanation": "A validation step can detect and remove unwanted text, ensuring the final output matches the required JSON format."
+    },
+    {
+      "question": "In the practice exercise, which fields should be included in the JSON output when extracting data from a receipt?",
+      "options": [
+        "\"date\", \"amount\", \"vendor\"",
+        "\"total\", \"items\", \"tax\"",
+        "\"customer\", \"address\", \"phone\"",
+        "\"product\", \"price\", \"quantity\""
+      ],
+      "answer": 0,
+      "explanation": "The exercise asks for the date, amount, and vendor, so those three keys belong in the JSON result."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
