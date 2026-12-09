@@ -1,0 +1,128 @@
+{
+  "day": 61,
+  "courseDate": "2026-12-04",
+  "publishAt": "2026-12-04T06:00:00+05:30",
+  "title": "Understanding AI Model Families",
+  "introduction": "In this lesson you will learn that AI is not a single tool. Different groups of models, called model families, are built for different kinds of tasks such as language, vision, speech, and reasoning.",
+  "sections": [
+    {
+      "heading": "What is an AI Model Family?",
+      "subheading": "A group of models that share similar design and purpose",
+      "paragraphs": [
+        "A model family is a collection of AI models that are built using the same basic architecture or training approach. They often differ in size, data, or fine‑tuning, but they solve similar kinds of problems.",
+        "Because they share a core design, families can be expanded easily to create new versions that are more powerful or adapted to specific needs."
+      ],
+      "example": {
+        "title": "Family of Language Models",
+        "content": "The GPT series (GPT‑2, GPT‑3, GPT‑4) are all part of the same language model family. Each new version builds on the same transformer architecture but uses more data and larger parameters to improve performance."
+      }
+    },
+    {
+      "heading": "General‑Purpose vs Specialized Models",
+      "subheading": "How models differ in scope and focus",
+      "paragraphs": [
+        "General‑purpose models are designed to handle many tasks with a single system. They can write text, answer questions, translate languages, and more, all without major changes.",
+        "Specialized models are tuned for a narrow task. They may perform one function, such as recognizing faces in photos, much better than a general model because they focus on that specific problem."
+      ],
+      "example": {
+        "title": "General‑Purpose Model Example",
+        "content": "GPT‑4 can draft emails, generate code, and create poetry, showing its ability to work across many domains without extra training."
+      }
+    },
+    {
+      "heading": "Common Model Families and Their Tasks",
+      "subheading": "Language, Vision, Speech, Generation, and Reasoning",
+      "paragraphs": [
+        "Language families (e.g., BERT, GPT) handle text understanding and generation. Vision families (e.g., ResNet, EfficientNet) work with images and video. Speech families (e.g., Whisper, DeepSpeech) process audio and convert speech to text.",
+        "Generation families create new content such as images (Stable Diffusion) or music, while reasoning families (e.g., AlphaZero) focus on problem solving and decision making."
+      ],
+      "example": {
+        "title": "Vision Model Family Example",
+        "content": "The ResNet family includes ResNet‑50, ResNet‑101, and ResNet‑152. All share the same residual‑network design but differ in depth, allowing them to be chosen based on accuracy needs and computational resources."
+      }
+    },
+    {
+      "heading": "Why Multiple Models Are Needed",
+      "subheading": "Matching the right tool to each problem",
+      "paragraphs": [
+        "Different tasks have unique data types and performance requirements. A model that excels at image classification may not understand spoken language, so using the appropriate family saves time and improves results.",
+        "Having several families also encourages innovation. Researchers can improve one family without affecting others, leading to faster advances in each area."
+      ],
+      "example": {
+        "title": "Choosing a Model for Voice Assistants",
+        "content": "A voice assistant uses a speech‑recognition model (like Whisper) to turn spoken words into text, then a language model (like GPT) to understand intent, and finally a text‑to‑speech model to reply. Each step uses a different model family."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Match Everyday Tasks to Model Families",
+    "instruction": "Write down three everyday activities (for example, translating a message, identifying a plant from a photo, or transcribing a meeting). For each activity, note which type of AI model family—language, vision, speech, generation, or reasoning—would be the best fit."
+  },
+  "keyTakeaways": [
+    "AI model families group together models that share a common design and are suited for similar kinds of data.",
+    "General‑purpose models can do many tasks, while specialized models focus on one task and often perform it better.",
+    "Choosing the right model family for a problem leads to better results and more efficient use of resources."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the main characteristic that defines an AI model family?",
+      "options": [
+        "They share a core design or architecture",
+        "They are trained on the same dataset",
+        "They produce the same type of output",
+        "They run on the same hardware"
+      ],
+      "answer": 0,
+      "explanation": "A model family groups models that use the same basic architecture or training approach, even if they differ in size or data."
+    },
+    {
+      "question": "Which of the following is an example of a specialized model?",
+      "options": [
+        "GPT-4",
+        "ResNet-50",
+        "Whisper",
+        "A model tuned only for face detection"
+      ],
+      "answer": 3,
+      "explanation": "Specialized models focus on a narrow task; a face‑detection‑only model is designed for that specific problem."
+    },
+    {
+      "question": "If you need to turn spoken words into written text, which model family should you choose?",
+      "options": [
+        "Language",
+        "Vision",
+        "Speech",
+        "Reasoning"
+      ],
+      "answer": 2,
+      "explanation": "Speech model families such as Whisper are built to process audio and convert speech to text."
+    },
+    {
+      "question": "Which statement about general‑purpose models is true?",
+      "options": [
+        "They require extensive fine‑tuning for each new task",
+        "They can perform many tasks without major changes",
+        "They are always smaller than specialized models",
+        "They cannot generate text"
+      ],
+      "answer": 1,
+      "explanation": "General‑purpose models are designed to handle a wide range of tasks using the same system, needing little or no extra training."
+    },
+    {
+      "question": "In the ResNet family, what mainly distinguishes ResNet‑50 from ResNet‑101?",
+      "options": [
+        "They use a different training algorithm",
+        "They have a different number of layers (depth)",
+        "They belong to different model families",
+        "They output different image sizes"
+      ],
+      "answer": 1,
+      "explanation": "ResNet‑50 and ResNet‑101 share the same residual‑network design; the key difference is the depth, i.e., the number of layers."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
