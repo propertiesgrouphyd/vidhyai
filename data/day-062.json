@@ -1,0 +1,129 @@
+{
+  "day": 62,
+  "courseDate": "2026-12-05",
+  "publishAt": "2026-12-05T06:00:00+05:30",
+  "title": "Small Models vs Large Models: When Bigger Is Not Always Better",
+  "introduction": "In this lesson we explore how the size of an AI model influences its abilities, speed, cost, and the best situations to use it. Understanding these differences helps you pick the right model for each task.",
+  "sections": [
+    {
+      "heading": "Understanding Model Size",
+      "subheading": "What makes a model small or large",
+      "paragraphs": [
+        "A model’s size is mainly measured by the number of parameters it contains. Small models have millions of parameters, while large models have billions.",
+        "The size determines how much data the model can store and how complex patterns it can learn."
+      ],
+      "example": {
+        "title": "Chatbot with a Small Model",
+        "content": "A small language model with 50 million parameters can answer basic questions quickly on a phone, but it may miss complex nuances."
+      }
+    },
+    {
+      "heading": "Capability and Performance",
+      "subheading": "How size affects what the model can do",
+      "paragraphs": [
+        "Larger models can understand and generate more detailed and accurate text because they have learned from more data.",
+        "Small models are faster but may produce simpler or less precise answers."
+      ],
+      "example": {
+        "title": "Summarizing Articles",
+        "content": "A large model with billions of parameters can produce detailed summaries, while a small model may only capture the main idea."
+      }
+    },
+    {
+      "heading": "Latency and Resource Needs",
+      "subheading": "Speed and hardware requirements",
+      "paragraphs": [
+        "Latency is the time a model takes to give a response. Small models usually respond in milliseconds on a regular CPU.",
+        "Large models often need a GPU or specialized hardware, leading to higher latency and more power consumption."
+      ],
+      "example": {
+        "title": "Real‑time Voice Assistant",
+        "content": "A small model runs in under 100 ms on a laptop, whereas a large model may need seconds and a GPU, causing delays."
+      }
+    },
+    {
+      "heading": "Cost and Task Suitability",
+      "subheading": "Choosing the right size for your project",
+      "paragraphs": [
+        "Running large models in the cloud costs more because they need powerful servers and more electricity.",
+        "For many everyday tasks, a small model provides enough quality at a fraction of the cost."
+      ],
+      "example": {
+        "title": "Email Classification for a Small Business",
+        "content": "Using a small model reduces cloud compute cost and is sufficient for sorting emails, while a large model would be unnecessarily expensive."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Model Size Decision Exercise",
+    "instruction": "Pick a simple task (e.g., translating a short sentence). Write down whether you would choose a small or large model and why, considering capability, speed, and cost."
+  },
+  "keyTakeaways": [
+    "Model size determines capability, speed, and resource needs.",
+    "Large models are more powerful but cost more and can be slower.",
+    "Small models are faster and cheaper, and are often enough for simple tasks.",
+    "Select the model size that matches the specific requirements of your task, not just the biggest one."
+  ],
+  "mcqs": [
+    {
+      "question": "What metric is primarily used to measure the size of an AI model?",
+      "options": [
+        "Number of training epochs",
+        "Number of parameters",
+        "Amount of training data",
+        "Size of the output vocabulary"
+      ],
+      "answer": 1,
+      "explanation": "Model size is mainly measured by the number of parameters it contains; more parameters mean a larger model."
+    },
+    {
+      "question": "Which of the following tasks is most suitable for a small model?",
+      "options": [
+        "Summarizing a detailed scientific paper",
+        "Real‑time voice assistant on a laptop",
+        "Generating poetry with complex metaphors",
+        "Running a large multilingual translation service"
+      ],
+      "answer": 1,
+      "explanation": "A small model can respond quickly on a regular CPU, making it ideal for real‑time voice assistants that need low latency."
+    },
+    {
+      "question": "How does latency usually compare between small and large models?",
+      "options": [
+        "Small models usually have higher latency than large models",
+        "Large models always run faster on CPUs",
+        "Small models typically have lower latency than large models",
+        "Latency is the same for both sizes"
+      ],
+      "answer": 2,
+      "explanation": "Because small models require fewer computations, they generally produce responses in milliseconds, while large models often need more time."
+    },
+    {
+      "question": "Why would a small business choose a small model for email classification?",
+      "options": [
+        "Small models are more accurate for email classification",
+        "Large models are cheaper to run in the cloud",
+        "Small models reduce cloud compute cost while providing sufficient accuracy",
+        "Small models require specialized GPU hardware"
+      ],
+      "answer": 2,
+      "explanation": "Small models are cheaper to run because they need less powerful servers, yet they still give enough quality for simple sorting tasks."
+    },
+    {
+      "question": "If a task needs nuanced understanding and detailed text generation, which model size is preferable?",
+      "options": [
+        "A small model",
+        "A large model",
+        "Either size works equally well",
+        "No model is needed"
+      ],
+      "answer": 1,
+      "explanation": "Large models have learned from more data and can capture finer nuances, making them better for detailed and accurate generation."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
