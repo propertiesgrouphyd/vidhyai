@@ -1,0 +1,132 @@
+{
+  "day": 63,
+  "courseDate": "2026-12-06",
+  "publishAt": "2026-12-06T06:00:00+05:30",
+  "title": "Open Models vs Proprietary Models",
+  "introduction": "In this lesson you will learn the difference between open‑source AI models that share their weights and proprietary models that are hosted by companies. Knowing the trade‑offs helps you choose the right tool for your project.",
+  "sections": [
+    {
+      "heading": "Proprietary AI Models",
+      "subheading": "Models that are owned and hosted by a company",
+      "paragraphs": [
+        "A proprietary model is developed by a company and kept private. Users can only access it through an API or a cloud service provided by the owner.",
+        "The company controls how the model is updated, priced, and who can use it. Users do not see the underlying code or weights.",
+        "Because the service is managed, users do not need to set up hardware, but they must follow the provider’s terms."
+      ],
+      "example": {
+        "title": "Using a paid language‑model API",
+        "content": "A developer signs up for a cloud AI service, sends text to the API, and receives a response. The developer never sees the model files or can change how the model works."
+      }
+    },
+    {
+      "heading": "Open‑Source and Open‑Weight Models",
+      "subheading": "Models whose code and parameters are publicly available",
+      "paragraphs": [
+        "Open models are released under licenses that let anyone download, study, and modify the code and weights.",
+        "These models can be run on personal computers or private servers, giving full control over data and behavior.",
+        "The community often contributes improvements, making the model evolve faster than a single company might."
+      ],
+      "example": {
+        "title": "Running a community‑released image classifier",
+        "content": "A student downloads a pre‑trained image‑recognition model from a public repository, installs it locally, and fine‑tunes it on their own pictures without paying any fees."
+      }
+    },
+    {
+      "heading": "Control, Customization, and Licensing",
+      "subheading": "How ownership affects what you can do with the model",
+      "paragraphs": [
+        "With open models you can change the architecture, retrain with new data, or embed the model in any product, as long as the license permits.",
+        "Proprietary models usually forbid modification; you can only use them as‑is and must obey usage limits.",
+        "Licenses vary: some open models use permissive licenses (e.g., MIT) while others use more restrictive ones (e.g., GPL) that may require sharing your changes."
+      ],
+      "example": {
+        "title": "Adapting a model for a specific language",
+        "content": "A nonprofit wants a speech‑to‑text system for a regional language. With an open model they can add local recordings and improve accuracy; with a proprietary service they must rely on the provider’s existing support."
+      }
+    },
+    {
+      "heading": "Infrastructure, Access, and Practical Considerations",
+      "subheading": "What you need to run the model and how you reach it",
+      "paragraphs": [
+        "Open models need hardware (GPU or CPU) and technical know‑how to set up the environment, which can be costly for large models.",
+        "Proprietary models run on the provider’s servers, so you only need an internet connection and API keys.",
+        "Choosing depends on budget, data privacy needs, and how quickly you need results."
+      ],
+      "example": {
+        "title": "Deploying a chatbot for a small business",
+        "content": "A shop owner uses a hosted chatbot service because it works instantly and requires no servers. A research lab prefers an open model to keep customer data on‑premise."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Model Choice Reflection",
+    "instruction": "Think of a simple project you want to build (e.g., a text summarizer). Write down whether an open model or a proprietary model would suit it better, and list two reasons for your choice."
+  },
+  "keyTakeaways": [
+    "Open models share code and weights, letting you modify and run them yourself.",
+    "Proprietary models are hosted by companies, offering convenience but limited control.",
+    "Choosing between them depends on licensing, customization needs, infrastructure, and data privacy."
+  ],
+  "mcqs": [
+    {
+      "question": "Which statement best describes a proprietary AI model?",
+      "options": [
+        "Its code and weights are publicly available for anyone to modify.",
+        "It is owned by a company and accessed via an API.",
+        "Users can run it on their own hardware without restrictions.",
+        "It always uses a permissive MIT license."
+      ],
+      "answer": 1,
+      "explanation": "A proprietary model is developed and kept private by a company, and users can only use it through the provider’s API or cloud service."
+    },
+    {
+      "question": "What is a key advantage of using an open‑weight model?",
+      "options": [
+        "You can change the architecture and retrain it with new data.",
+        "You do not need any hardware to run the model.",
+        "You receive unlimited free API calls from the provider.",
+        "It guarantees higher accuracy than any proprietary model."
+      ],
+      "answer": 0,
+      "explanation": "Open models release their code and weights, allowing users to modify the model structure and train it on their own data."
+    },
+    {
+      "question": "Which licensing scenario would require you to share your own modifications publicly?",
+      "options": [
+        "MIT license",
+        "Apache 2.0 license",
+        "GPL license",
+        "Proprietary license"
+      ],
+      "answer": 2,
+      "explanation": "The GPL is a copyleft license that obliges anyone who distributes a modified version to also share the source code."
+    },
+    {
+      "question": "A small business wants to add a chatbot quickly without managing servers. Which model type is most suitable?",
+      "options": [
+        "Open model run on a local GPU",
+        "Proprietary model accessed through a cloud API",
+        "Open model with a restrictive license",
+        "Proprietary model that you can modify"
+      ],
+      "answer": 1,
+      "explanation": "A hosted proprietary service provides instant access via an API and removes the need for the business to set up or maintain hardware."
+    },
+    {
+      "question": "Which factor is NOT typically a reason to choose a proprietary model over an open model?",
+      "options": [
+        "Full control over model internals",
+        "Lower upfront hardware cost",
+        "Immediate access via internet",
+        "No need to handle model updates"
+      ],
+      "answer": 0,
+      "explanation": "Proprietary models limit user control; you cannot modify the internal architecture, which is a reason to prefer open models instead."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
