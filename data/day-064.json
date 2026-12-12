@@ -1,0 +1,140 @@
+{
+  "day": 64,
+  "courseDate": "2026-12-07",
+  "publishAt": "2026-12-07T06:00:00+05:30",
+  "title": "Cloud AI vs Local AI: Understanding the Differences",
+  "introduction": "In today’s world, AI can run on remote servers or directly on your own devices. Knowing the strengths and limits of each option helps you choose the right solution for your needs.",
+  "sections": [
+    {
+      "heading": "What is Cloud AI?",
+      "subheading": "AI services delivered over the internet",
+      "paragraphs": [
+        "Cloud AI means you send data to a remote server where powerful AI models process it and send back results. The provider maintains the hardware and software.",
+        "You only need an internet connection and a simple client, such as a web app or mobile app, to use cloud AI."
+      ],
+      "example": {
+        "title": "Using a cloud translation API",
+        "content": "A developer sends a text string to a cloud translation service like Google Translate API. The service returns the translated text without the developer installing any language model locally."
+      }
+    },
+    {
+      "heading": "What is Local AI?",
+      "subheading": "Running AI models on your own device",
+      "paragraphs": [
+        "Local AI runs the model on your personal computer, smartphone, or on-premise server. All computation happens where the data originates.",
+        "You control the hardware, software updates, and data flow, but you must provide enough processing power and storage."
+      ],
+      "example": {
+        "title": "Running a face detection model on a smartphone",
+        "content": "A mobile app includes a pre‑trained face detection model. When you open the camera, the app processes each frame locally to find faces, without sending images to the internet."
+      }
+    },
+    {
+      "heading": "Privacy and Control",
+      "subheading": "Who sees your data?",
+      "paragraphs": [
+        "With cloud AI, your data travels to the provider’s servers, which may store or analyze it according to their policies. This can raise privacy concerns for sensitive information.",
+        "Local AI keeps data on your device or internal network, giving you full control over who can access it and reducing exposure to external breaches."
+      ],
+      "example": {
+        "title": "Medical image analysis",
+        "content": "A clinic can either upload patient scans to a cloud AI service for diagnosis or run the same model on a secure local server. Keeping the scans local protects patient confidentiality."
+      }
+    },
+    {
+      "heading": "Cost, Performance, and Hardware",
+      "subheading": "Expenses and speed considerations",
+      "paragraphs": [
+        "Cloud AI charges you per use or per compute hour, which can be cheap for occasional tasks but expensive at scale. It also adds network latency because data must travel to the cloud.",
+        "Local AI requires upfront investment in hardware (GPUs, CPUs, memory) and ongoing maintenance, but once set up it can process data quickly with no network delay."
+      ],
+      "example": {
+        "title": "Chatbot response time",
+        "content": "A chatbot hosted on a cloud platform may take a few hundred milliseconds to respond due to network round‑trip, while the same model running on a local server can reply almost instantly."
+      }
+    },
+    {
+      "heading": "Choosing the Right Approach",
+      "subheading": "Matching AI deployment to your scenario",
+      "paragraphs": [
+        "If you need heavy compute, occasional use, and easy updates, cloud AI is often best. If you need low latency, offline capability, or strict data privacy, local AI may be preferable.",
+        "Consider factors like data sensitivity, budget, internet reliability, and required speed to decide which deployment fits your simple scenario."
+      ],
+      "example": {
+        "title": "Smart home voice assistant",
+        "content": "A voice assistant that works even when the internet is down uses local AI for basic commands, while more complex queries are sent to the cloud when a connection is available."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Simple Decision Exercise",
+    "instruction": "Think of one everyday task where you use AI (for example, photo organization). Write down whether you would prefer cloud AI or local AI for that task and give one reason for your choice."
+  },
+  "keyTakeaways": [
+    "Cloud AI runs models on remote servers and requires only an internet connection, but data leaves your device.",
+    "Local AI runs models on your own hardware, giving you full data control and low latency, but needs sufficient processing resources.",
+    "Choosing between cloud and local AI depends on privacy needs, cost, performance, hardware availability, and connectivity."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the main characteristic of Cloud AI?",
+      "options": [
+        "It runs AI models on remote servers",
+        "It runs AI models on the user's device",
+        "It requires no internet connection",
+        "It stores all data locally"
+      ],
+      "answer": 0,
+      "explanation": "Cloud AI processes data on remote servers, so users only need an internet connection and do not run the models locally."
+    },
+    {
+      "question": "Which deployment keeps user data on the device, giving full control over privacy?",
+      "options": [
+        "Cloud AI",
+        "Local AI",
+        "Both Cloud and Local AI",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "Local AI runs the model on the user's own hardware, so the data never leaves the device, providing full privacy control."
+    },
+    {
+      "question": "For a startup that only needs AI inference a few times a month, which deployment is usually more cost‑effective?",
+      "options": [
+        "Building a local data center",
+        "Purchasing high‑end GPUs",
+        "Using cloud AI with pay‑per‑use pricing",
+        "Installing AI on every employee’s laptop"
+      ],
+      "answer": 2,
+      "explanation": "Pay‑per‑use cloud AI avoids large upfront hardware costs, making it cheaper for occasional, low‑volume tasks."
+    },
+    {
+      "question": "Which of the following is a key advantage of using cloud AI?",
+      "options": [
+        "No need for powerful local hardware",
+        "Complete control over data storage",
+        "Zero network latency",
+        "Free unlimited usage"
+      ],
+      "answer": 0,
+      "explanation": "Cloud AI lets users rely on the provider's hardware, so they do not need to invest in high‑performance local devices."
+    },
+    {
+      "question": "Which scenario would most likely require local AI rather than cloud AI?",
+      "options": [
+        "Translating a public website",
+        "Analyzing public social media trends",
+        "Running a game recommendation engine",
+        "Processing patient medical images in a clinic"
+      ],
+      "answer": 3,
+      "explanation": "Medical images contain sensitive patient information, so keeping the data and processing on a secure local server protects privacy."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
