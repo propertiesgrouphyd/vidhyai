@@ -1,0 +1,140 @@
+{
+  "day": 65,
+  "courseDate": "2026-12-08",
+  "publishAt": "2026-12-08T06:00:00+05:30",
+  "title": "Model Quality, Speed, and Cost Trade‑offs",
+  "introduction": "Choosing the right AI model means balancing how good it is, how fast it works, and how much it costs. This lesson helps you understand these three factors and how to pick the best model for real‑world needs.",
+  "sections": [
+    {
+      "heading": "What is Model Quality?",
+      "subheading": "Measuring how well a model performs its task",
+      "paragraphs": [
+        "Model quality tells us how accurate or reliable the output is. High quality means the model makes fewer mistakes.",
+        "Quality is often shown with scores like accuracy, F1‑score, or BLEU, but these numbers alone do not tell the whole story."
+      ],
+      "example": {
+        "title": "Spam detection accuracy",
+        "content": "A model that correctly flags 95% of spam emails has higher quality than one that catches only 80% of spam."
+      }
+    },
+    {
+      "heading": "Understanding Latency",
+      "subheading": "How quickly a model returns a result",
+      "paragraphs": [
+        "Latency is the time taken from sending an input to receiving the output. Low latency feels instant to users.",
+        "High latency can frustrate users, especially in real‑time applications like voice assistants or gaming."
+      ],
+      "example": {
+        "title": "Voice assistant response time",
+        "content": "A model that replies in 200 ms feels instant, while one that takes 2 seconds feels slow and may be abandoned."
+      }
+    },
+    {
+      "heading": "Considering Cost",
+      "subheading": "Expenses of running and maintaining a model",
+      "paragraphs": [
+        "Cost includes compute resources, memory, and any cloud fees for each prediction. Larger models usually cost more per use.",
+        "When a product scales to millions of predictions, even a small cost difference per request adds up quickly."
+      ],
+      "example": {
+        "title": "Cloud inference pricing",
+        "content": "Running a large model may cost $0.10 per 1,000 predictions, while a smaller model may cost $0.02 for the same number of predictions."
+      }
+    },
+    {
+      "heading": "Balancing Quality, Latency, and Cost",
+      "subheading": "Finding the right mix for your application",
+      "paragraphs": [
+        "Every project has different priorities. Some need the highest accuracy, others need speed or low cost.",
+        "The best model is the one that meets the most important requirements while staying within budget and performance limits."
+      ],
+      "example": {
+        "title": "Smart home thermostat",
+        "content": "A thermostat needs fast decisions (low latency) and low power cost, so a slightly less accurate but cheaper model is chosen."
+      }
+    },
+    {
+      "heading": "Making Decisions Based on Requirements",
+      "subheading": "Why benchmarks alone are not enough",
+      "paragraphs": [
+        "Benchmarks show how models perform on standard tests, but they do not reflect your specific use case.",
+        "You must compare quality, latency, and cost against the real needs of your users and business."
+      ],
+      "example": {
+        "title": "Choosing a translation model",
+        "content": "Even if Model A scores higher on BLEU, Model B may be selected because it runs faster on mobile devices and costs less, matching the app’s constraints."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Identify Your Priorities",
+    "instruction": "Think of a simple AI task you use daily (e.g., photo tagging). Write down which factor—quality, speed, or cost—is most important for that task and why."
+  },
+  "keyTakeaways": [
+    "Model quality, latency, and cost are three key factors that affect how well an AI model fits a real‑world problem.",
+    "Higher benchmark scores do not guarantee the best choice; consider the specific requirements of your application.",
+    "Balancing the three factors often means compromising on one to gain benefits in the others."
+  ],
+  "mcqs": [
+    {
+      "question": "What does model quality primarily measure?",
+      "options": [
+        "How accurate or reliable the model's output is",
+        "How fast the model processes inputs",
+        "How much the model costs to run",
+        "How much memory the model uses"
+      ],
+      "answer": 0,
+      "explanation": "Model quality refers to the accuracy and reliability of the predictions, not speed, cost, or memory usage."
+    },
+    {
+      "question": "In the voice‑assistant example, the difference between 200 ms and 2 seconds illustrates which factor?",
+      "options": [
+        "Cost per prediction",
+        "Latency (response time)",
+        "Model quality",
+        "Scalability"
+      ],
+      "answer": 1,
+      "explanation": "Latency is the time from sending an input to receiving the output; a 200 ms response feels instant, while 2 seconds feels slow."
+    },
+    {
+      "question": "Why is a small per‑request cost important when a product handles millions of predictions?",
+      "options": [
+        "It makes the model more accurate",
+        "It shortens the latency",
+        "It keeps total expenses low when usage is high",
+        "It reduces the need for GPU memory"
+      ],
+      "answer": 2,
+      "explanation": "Even a tiny cost per request adds up to a large total expense at scale, so lower per‑request cost saves money."
+    },
+    {
+      "question": "In the smart‑home thermostat scenario, why was a slightly less accurate model chosen?",
+      "options": [
+        "Because accuracy is the top priority for thermostats",
+        "Because the model has the highest BLEU score",
+        "Because it uses less memory",
+        "Because fast decisions and low power cost are more important than perfect accuracy"
+      ],
+      "answer": 3,
+      "explanation": "Thermostats need quick, low‑power decisions, so a model with lower latency and cost is preferred even if it is a bit less accurate."
+    },
+    {
+      "question": "Which statement best explains why benchmark scores alone are insufficient for model selection?",
+      "options": [
+        "Benchmarks directly measure the cost of running a model",
+        "Benchmarks do not reflect the specific needs of your application",
+        "Benchmarks guarantee the highest possible accuracy",
+        "Benchmarks show the exact latency in production"
+      ],
+      "answer": 1,
+      "explanation": "Benchmarks are generic tests; they may not match the real‑world requirements such as latency, cost, or domain‑specific performance."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
