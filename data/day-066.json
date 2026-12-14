@@ -1,0 +1,141 @@
+{
+  "day": 66,
+  "courseDate": "2026-12-09",
+  "publishAt": "2026-12-09T06:00:00+05:30",
+  "title": "Understanding Context Length and Long-Context AI",
+  "introduction": "In this lesson you will learn how much information an AI model can see at once, what tokens are, and why the size of this \"context window\" matters for documents, chats, and big tasks.",
+  "sections": [
+    {
+      "heading": "What Is a Context Window?",
+      "subheading": "The AI’s short‑term memory",
+      "paragraphs": [
+        "A context window is the amount of text the model can look at in one step. It works like a short‑term memory that holds the recent words or sentences.",
+        "If the text is longer than the window, the model only sees the part that fits and ignores the rest."
+      ],
+      "example": {
+        "title": "Chat with a short question",
+        "content": "You ask a chatbot: \"What is the capital of France?\" The question and the answer both fit inside the window, so the model responds correctly."
+      }
+    },
+    {
+      "heading": "Tokens: The Building Blocks of Context",
+      "subheading": "How words become numbers",
+      "paragraphs": [
+        "Tokens are small pieces of text that the model turns into numbers. A token can be a whole word, part of a word, or even punctuation.",
+        "The model counts tokens, not characters, to decide how much fits in the window."
+      ],
+      "example": {
+        "title": "Counting tokens in a sentence",
+        "content": "The sentence \"AI helps many people.\" becomes 5 tokens: [AI] [helps] [many] [people] [.]"
+      }
+    },
+    {
+      "heading": "Why Context Length Matters",
+      "subheading": "Impact on documents and conversations",
+      "paragraphs": [
+        "A larger context lets the model keep more information, which improves answers for long articles or multi‑turn chats.",
+        "When the needed information exceeds the window, the model may forget earlier parts and give incomplete or wrong answers."
+      ],
+      "example": {
+        "title": "Summarizing a long article",
+        "content": "If an article has 4,000 tokens but the model’s window is 2,000, the summary will miss the first half unless you split or summarize the text first."
+      }
+    },
+    {
+      "heading": "Challenges of Very Long Contexts",
+      "subheading": "When the window is not enough",
+      "paragraphs": [
+        "Very long inputs must be cut, which can lose important details.",
+        "Longer windows require more computing power, making the response slower and more expensive."
+      ],
+      "example": {
+        "title": "Chatbot handling a full book",
+        "content": "Trying to feed an entire novel (over 100,000 tokens) to a model with a 4,000‑token window will force the model to see only a tiny slice, missing the story’s plot."
+      }
+    },
+    {
+      "heading": "Strategies for Managing Long Inputs",
+      "subheading": "Techniques to work around limits",
+      "paragraphs": [
+        "Chunking splits the text into smaller pieces that each fit the window, then processes them one by one.",
+        "Summarization creates a short version of the text before sending it to the model.",
+        "Retrieval fetches only the most relevant parts from a large document for each query."
+      ],
+      "example": {
+        "title": "Breaking a report into sections",
+        "content": "A 10,000‑token report is divided into five 2,000‑token sections. The model answers questions about each section separately, then combines the answers."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Estimate Token Count",
+    "instruction": "Take a short paragraph (about 20 words). Count each word as one token, and count punctuation marks like commas or periods as separate tokens. Write down your total token estimate."
+  },
+  "keyTakeaways": [
+    "The context window is the maximum number of tokens an AI model can process at once.",
+    "Tokens are the units the model counts, not characters or words exactly.",
+    "Longer context improves understanding, but exceeding the window leads to lost information and higher cost."
+  ],
+  "mcqs": [
+    {
+      "question": "What does the term \"context window\" mean in an AI language model?",
+      "options": [
+        "The total amount of data used to train the model",
+        "The amount of text the model can look at in one step",
+        "The number of layers in the neural network",
+        "The speed at which the model generates responses"
+      ],
+      "answer": 1,
+      "explanation": "A context window is the short‑term memory that holds the recent words or sentences the model can process at once."
+    },
+    {
+      "question": "Which statement best describes a token?",
+      "options": [
+        "Tokens are always whole words",
+        "Tokens are counted as individual characters",
+        "Tokens can be whole words, parts of words, or punctuation marks",
+        "Tokens are only numeric values that the model creates"
+      ],
+      "answer": 2,
+      "explanation": "Tokens are the smallest pieces of text the model converts to numbers; they may be whole words, sub‑words, or punctuation."
+    },
+    {
+      "question": "If a 4,000‑token article is given to a model whose context window is 2,000 tokens and no preprocessing is done, what is most likely to happen?",
+      "options": [
+        "The model will automatically expand its window to fit the whole article",
+        "The model will only see the first 2,000 tokens and ignore the rest",
+        "The model will summarize the entire article perfectly",
+        "The model will stop working and return an error"
+      ],
+      "answer": 1,
+      "explanation": "When the input exceeds the window, the model can only process the part that fits, so the later portion is omitted."
+    },
+    {
+      "question": "Which technique involves splitting a long document into smaller pieces that each fit inside the context window?",
+      "options": [
+        "Chunking",
+        "Summarization",
+        "Retrieval",
+        "Tokenization"
+      ],
+      "answer": 0,
+      "explanation": "Chunking breaks the text into sections that are small enough for the model's window, allowing each piece to be processed separately."
+    },
+    {
+      "question": "Which of the following is NOT a benefit of increasing the context window size?",
+      "options": [
+        "Better handling of long documents",
+        "More accurate multi‑turn conversations",
+        "Ability to keep earlier information in memory",
+        "Reduced computational cost"
+      ],
+      "answer": 3,
+      "explanation": "A larger window improves understanding but requires more computing power, making it slower and more expensive, not cheaper."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
