@@ -1,0 +1,130 @@
+{
+  "day": 67,
+  "courseDate": "2026-12-10",
+  "publishAt": "2026-12-10T06:00:00+05:30",
+  "title": "Understanding Multimodal Models and Their Capabilities",
+  "introduction": "Modern AI can work with many kinds of data at once. Knowing which models handle text, images, audio, or video helps you pick the right tool for any problem.",
+  "sections": [
+    {
+      "heading": "What is a Multimodal Model?",
+      "subheading": "Combining different types of data in one AI system",
+      "paragraphs": [
+        "A multimodal model can process more than one kind of input, such as text together with pictures.",
+        "It learns patterns that link these modalities, allowing it to answer questions that involve both language and visual information."
+      ],
+      "example": {
+        "title": "ChatGPT with Image Input",
+        "content": "A version of ChatGPT that can look at a photo of a cat and describe its color, showing how text and image are processed together."
+      }
+    },
+    {
+      "heading": "Common Modalities: Text, Image, Audio, and Video",
+      "subheading": "Different ways information can be presented to a model",
+      "paragraphs": [
+        "Text is the most common input, used for reading and writing tasks.",
+        "Images let models see visual scenes, useful for captioning or object detection.",
+        "Audio lets models hear speech or sounds, enabling transcription and voice commands.",
+        "Video combines many images over time, allowing analysis of motion and events."
+      ],
+      "example": {
+        "title": "Voice‑to‑Text Transcription",
+        "content": "An audio‑AI model receives a spoken sentence and outputs the written text, illustrating audio as input and text as output."
+      }
+    },
+    {
+      "heading": "Checking What a Model Can Accept and Produce",
+      "subheading": "Reading documentation and testing inputs",
+      "paragraphs": [
+        "Model pages usually list supported input and output types, such as \"image → text\" or \"audio → text\".",
+        "A quick test on a demo site can confirm the claim: upload a sample and see the result."
+      ],
+      "example": {
+        "title": "Testing an Image Caption Model",
+        "content": "You upload a photo to the model’s demo page; if it returns a caption, the model supports image input and text output."
+      }
+    },
+    {
+      "heading": "Matching Model Capabilities to Your Project",
+      "subheading": "Choosing the right tool based on required modalities",
+      "paragraphs": [
+        "First list the data you have and the result you need. Then compare those needs with the model’s supported modalities.",
+        "Selecting a model that matches both input and output avoids extra conversion steps and improves performance."
+      ],
+      "example": {
+        "title": "Building a Shopping Assistant",
+        "content": "If the assistant must see product photos and answer questions, you select a vision‑language model that handles both image and text."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Identify Required Modalities",
+    "instruction": "Think of a simple task you want to automate (e.g., translating spoken instructions). Write down the input type(s) and the desired output type(s), then note whether you need a text‑only model or a multimodal model."
+  },
+  "keyTakeaways": [
+    "Multimodal models can handle two or more data types such as text, image, audio, or video.",
+    "Always check a model’s documented input and output modalities before using it.",
+    "Match the task’s required modalities with a model that supports them to avoid unnecessary steps."
+  ],
+  "mcqs": [
+    {
+      "question": "What best describes a multimodal model?",
+      "options": [
+        "It processes only text data.",
+        "It can process more than one type of input, such as text and images.",
+        "It only generates audio output.",
+        "It is limited to image classification tasks."
+      ],
+      "answer": 1,
+      "explanation": "A multimodal model is defined by its ability to handle two or more different data types at the same time."
+    },
+    {
+      "question": "Which example from the lesson shows an audio‑to‑text capability?",
+      "options": [
+        "Voice‑to‑Text Transcription",
+        "ChatGPT with Image Input",
+        "Testing an Image Caption Model",
+        "Building a Shopping Assistant"
+      ],
+      "answer": 0,
+      "explanation": "The voice‑to‑text example describes an audio model receiving spoken words and outputting written text."
+    },
+    {
+      "question": "If a project needs to see product photos and answer questions in text, which model should be chosen?",
+      "options": [
+        "A text‑only model",
+        "A vision‑language multimodal model",
+        "An audio‑only model",
+        "A video‑only model"
+      ],
+      "answer": 1,
+      "explanation": "Seeing images and producing text requires a model that handles both image and text modalities."
+    },
+    {
+      "question": "Where is the most reliable place to check what inputs and outputs a model supports?",
+      "options": [
+        "In the model’s source code",
+        "By guessing based on its name",
+        "In the model’s documentation page",
+        "By reading an unrelated blog post"
+      ],
+      "answer": 2,
+      "explanation": "Model pages usually list supported input and output types, making the documentation the reliable source."
+    },
+    {
+      "question": "What is a likely consequence of using a model whose modalities do not match the task requirements?",
+      "options": [
+        "The system will run faster.",
+        "The model will automatically improve accuracy.",
+        "No extra work will be needed.",
+        "Additional conversion steps will be required."
+      ],
+      "answer": 3,
+      "explanation": "When the model’s input or output types differ from what the task needs, you must add conversion steps, which adds complexity."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
