@@ -1,0 +1,128 @@
+{
+  "day": 68,
+  "courseDate": "2026-12-11",
+  "publishAt": "2026-12-11T06:00:00+05:30",
+  "title": "AI Model Benchmarks and Leaderboards",
+  "introduction": "Benchmarks are standard tests that let us compare how well different AI models perform. Knowing how to read these scores helps you choose the right model for real‑world tasks.",
+  "sections": [
+    {
+      "heading": "What Are AI Benchmarks?",
+      "subheading": "Standard tests that measure model abilities",
+      "paragraphs": [
+        "A benchmark is a fixed dataset and a set of rules used to evaluate an AI model. It provides a common ground so researchers can compare results fairly.",
+        "Benchmarks are created by experts and are reused many times, so the scores become a reference point for the community."
+      ],
+      "example": {
+        "title": "Image Classification Benchmark",
+        "content": "The ImageNet benchmark contains millions of labeled pictures. Models are scored by how many images they classify correctly, giving an accuracy percentage."
+      }
+    },
+    {
+      "heading": "How Benchmark Scores Are Reported",
+      "subheading": "Understanding the numbers behind the rankings",
+      "paragraphs": [
+        "Scores can be simple percentages like accuracy, or more complex metrics such as F1‑score, BLEU, or ROUGE. Each metric captures a different aspect of performance.",
+        "When a paper reports a score, it usually includes the metric name, the dataset used, and sometimes the hardware or training details."
+      ],
+      "example": {
+        "title": "Accuracy on a Sentiment Analysis Test",
+        "content": "A sentiment model is tested on the SST‑2 dataset and achieves 92% accuracy. This means it correctly labels 92 out of 100 sentences as positive or negative."
+      }
+    },
+    {
+      "heading": "Reading Model Comparisons Critically",
+      "subheading": "Looking beyond the headline numbers",
+      "paragraphs": [
+        "Two models may show different scores because they were tested on slightly different data splits or used different preprocessing steps. Always check the experimental setup.",
+        "Metrics can favor certain behaviours. For example, high accuracy does not guarantee good performance on rare classes, which might be better captured by F1‑score."
+      ],
+      "example": {
+        "title": "Two Language Models on Different Datasets",
+        "content": "Model A scores 85% BLEU on a news translation set, while Model B scores 88% BLEU on a literary translation set. The higher score does not mean Model B is universally better; the tasks differ."
+      }
+    },
+    {
+      "heading": "Limitations of Benchmarks",
+      "subheading": "Why a high score may not mean real‑world success",
+      "paragraphs": [
+        "Benchmarks are often narrow, focusing on a single task. Real‑world applications may need robustness, speed, or fairness, which are not captured by the benchmark.",
+        "Models can over‑fit to benchmark data, learning shortcuts that boost scores but fail on new, unseen data. This is called benchmark overfitting."
+      ],
+      "example": {
+        "title": "Chatbot Scoring High on a Dialogue Benchmark",
+        "content": "A chatbot achieves 95% on the ConvAI2 leaderboard but struggles with everyday customer queries because the benchmark only tests short, scripted conversations."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Compare Two Model Summaries",
+    "instruction": "Find two recent AI model papers online. Write down each model's main benchmark score and note one thing the score does not reveal about real‑world use."
+  },
+  "keyTakeaways": [
+    "Benchmarks provide a common way to measure and compare AI models, but they only test specific tasks.",
+    "Look at the metric, dataset, and testing conditions before trusting a benchmark score.",
+    "High benchmark scores do not guarantee that a model will work well in real‑world situations; consider other factors like robustness and fairness."
+  ],
+  "mcqs": [
+    {
+      "question": "What does the term \"benchmark\" refer to in AI model evaluation?",
+      "options": [
+        "A fixed dataset and a set of rules used to evaluate a model",
+        "A special type of neural network architecture",
+        "The hardware on which a model is trained",
+        "A programming language for AI development"
+      ],
+      "answer": 0,
+      "explanation": "A benchmark is defined as a fixed dataset together with evaluation rules, providing a common ground for comparing model performance."
+    },
+    {
+      "question": "Which metric is most useful when a model must perform well on rare classes?",
+      "options": [
+        "Accuracy",
+        "F1‑score",
+        "BLEU",
+        "ROUGE"
+      ],
+      "answer": 1,
+      "explanation": "F1‑score balances precision and recall, making it better than plain accuracy for evaluating performance on infrequent or rare classes."
+    },
+    {
+      "question": "Model A scores 85% BLEU on a news translation set, while Model B scores 88% BLEU on a literary translation set. Which statement is most accurate?",
+      "options": [
+        "Model B is universally better than Model A",
+        "The scores cannot be directly compared because the tasks differ",
+        "Both models have identical performance overall",
+        "Model A used a larger training dataset"
+      ],
+      "answer": 1,
+      "explanation": "BLEU scores are task‑specific; a higher score on a different dataset does not imply overall superiority, so the scores should not be directly compared."
+    },
+    {
+      "question": "What is meant by \"benchmark overfitting\"?",
+      "options": [
+        "The model learns shortcuts that raise benchmark scores but fails on new data",
+        "The model runs faster on the benchmark hardware",
+        "The model uses more parameters than necessary",
+        "The model achieves perfect accuracy on every task"
+      ],
+      "answer": 0,
+      "explanation": "Benchmark overfitting occurs when a model optimizes for the benchmark data, gaining high scores while performing poorly on unseen, real‑world data."
+    },
+    {
+      "question": "Which aspect is typically NOT captured by standard AI benchmarks?",
+      "options": [
+        "Robustness to input variations",
+        "Inference speed",
+        "Fairness across demographic groups",
+        "Accuracy on the test set"
+      ],
+      "answer": 2,
+      "explanation": "Standard benchmarks usually focus on task performance like accuracy, often ignoring broader concerns such as fairness."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
