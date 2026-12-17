@@ -1,0 +1,140 @@
+{
+  "day": 69,
+  "courseDate": "2026-12-12",
+  "publishAt": "2026-12-12T06:00:00+05:30",
+  "title": "Choosing the Right AI Model for a Task",
+  "introduction": "Selecting the right AI model is essential to build solutions that work well, stay affordable, and respect user privacy. This lesson shows a simple step‑by‑step framework to match a model to a real task.",
+  "sections": [
+    {
+      "heading": "Understand the Task Requirements",
+      "subheading": "List what the application needs to achieve",
+      "paragraphs": [
+        "Start by describing the problem you want to solve. Identify the input type (text, image, audio) and the desired output (label, answer, recommendation).",
+        "Note any special needs such as high accuracy, low error tolerance, or the ability to handle large documents."
+      ],
+      "example": {
+        "title": "Chatbot for Customer Support",
+        "content": "A company wants a chatbot that answers common questions from customers. The input is short text, the output is a helpful sentence, and the bot must respond within 2 seconds while keeping conversation history for context."
+      }
+    },
+    {
+      "heading": "Match Requirements to Model Capabilities",
+      "subheading": "Find models that can handle the needed data and output",
+      "paragraphs": [
+        "Look for AI architectures that support your input and output types. For text, consider language models; for images, use vision models; for mixed data, explore multimodal models.",
+        "Check the model’s known strengths, such as high accuracy on sentiment analysis or fast inference on edge devices."
+      ],
+      "example": {
+        "title": "Image Classification Model Options",
+        "content": "A farmer wants to identify crop diseases from leaf photos. They need a model that works with images and can classify many disease categories. Options include a small MobileNet for on‑device use or a larger ResNet for cloud inference with higher accuracy."
+      }
+    },
+    {
+      "heading": "Evaluate Cost and Latency",
+      "subheading": "Consider how much you can spend and how fast the model must respond",
+      "paragraphs": [
+        "Estimate the cost of running the model, including cloud compute, storage, and API fees. Compare this with your budget.",
+        "Measure the expected response time (latency). Real‑time applications like voice assistants need low latency, while batch jobs can tolerate slower responses."
+      ],
+      "example": {
+        "title": "Real‑time Translation Service",
+        "content": "A travel app offers instant speech translation. The model must return results in under 500 ms and operate on a limited budget. A lightweight transformer model hosted on a regional server may meet both cost and latency goals."
+      }
+    },
+    {
+      "heading": "Check Privacy and Deployment Constraints",
+      "subheading": "Decide where the model will run and what data can be shared",
+      "paragraphs": [
+        "If the data is sensitive, prefer on‑premise or edge deployment to keep information local. Cloud deployment may be cheaper but can raise privacy concerns.",
+        "Review regulations such as GDPR that may restrict sending personal data to external servers."
+      ],
+      "example": {
+        "title": "Medical Data Analysis on Local Server",
+        "content": "A clinic wants to analyze patient X‑ray images. Because health data is protected, they choose a model that can run on their own secure server, avoiding any cloud transmission."
+      }
+    },
+    {
+      "heading": "Make the Final Selection",
+      "subheading": "Combine all factors to pick the best model",
+      "paragraphs": [
+        "Create a comparison table that lists each candidate model with its accuracy, cost, latency, privacy level, and deployment options. Rank the models based on the most critical factors for your project.",
+        "Select the model that meets the minimum requirements while offering the best overall trade‑off."
+      ],
+      "example": {
+        "title": "Choosing a Model for a Smart Home Assistant",
+        "content": "The team lists three voice‑recognition models: Model A (high accuracy, high cost, cloud only), Model B (moderate accuracy, low cost, edge capable), Model C (low accuracy, very low cost, edge only). Because the assistant must work offline and stay cheap, they choose Model B."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Model Selection Checklist",
+    "instruction": "Pick a simple task, such as sorting incoming emails into categories. Write a short checklist that includes: (1) task input and output, (2) required accuracy, (3) acceptable latency, (4) cost limit, (5) privacy needs, and (6) a preferred model type."
+  },
+  "keyTakeaways": [
+    "Identify all task requirements before looking at models.",
+    "Match the data type and output format to the model’s capabilities.",
+    "Balance accuracy, cost, latency, and privacy to choose the most suitable model."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the first step when choosing an AI model for a new application?",
+      "options": [
+        "Describe the problem and list the input and output types",
+        "Identify a model architecture that might work",
+        "Decide whether to deploy on cloud or edge",
+        "Estimate the cost of running the model"
+      ],
+      "answer": 0,
+      "explanation": "The lesson says you should start by describing the problem and identifying the required inputs and outputs before looking at any models."
+    },
+    {
+      "question": "Which type of model is most suitable for a task that receives leaf photos and must label crop diseases?",
+      "options": [
+        "Language model",
+        "Speech model",
+        "Vision model",
+        "Multimodal model"
+      ],
+      "answer": 2,
+      "explanation": "Images are processed by vision models; the example about crop disease classification compares MobileNet and ResNet, both vision models."
+    },
+    {
+      "question": "A travel app needs instant speech translation with responses under 500 ms and a limited budget. Which characteristic should be prioritized when selecting a model?",
+      "options": [
+        "Highest possible accuracy",
+        "Ability to run on edge devices",
+        "Largest number of parameters",
+        "Lowest possible latency"
+      ],
+      "answer": 3,
+      "explanation": "Real‑time translation requires the model to respond quickly, so low latency is the most critical factor, as highlighted in the latency discussion."
+    },
+    {
+      "question": "When a clinic must analyze patient X‑ray images while keeping data private, which deployment option best addresses privacy concerns?",
+      "options": [
+        "Use a cloud server located in another country",
+        "Run the model on an on‑premise or edge server",
+        "Send data to a public API after anonymisation",
+        "Use a third‑party SaaS platform"
+      ],
+      "answer": 1,
+      "explanation": "Sensitive health data should stay local; the lesson recommends on‑premise or edge deployment to avoid sending personal data to external servers."
+    },
+    {
+      "question": "In the smart home assistant example, why was Model B chosen over Model A and Model C?",
+      "options": [
+        "It had the highest accuracy",
+        "It required cloud‑only deployment",
+        "It met the offline requirement and stayed low‑cost",
+        "It offered the lowest latency regardless of cost"
+      ],
+      "answer": 2,
+      "explanation": "Model B was selected because the assistant needed to work offline and be inexpensive, matching the project’s critical factors."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
