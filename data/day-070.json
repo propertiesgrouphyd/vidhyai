@@ -1,0 +1,128 @@
+{
+  "day": 70,
+  "courseDate": "2026-12-13",
+  "publishAt": "2026-12-13T06:00:00+05:30",
+  "title": "AI Model Selection Challenge: Choosing the Right Model for Real-World Scenarios",
+  "introduction": "In this lesson you will learn how to pick the best AI model for different real‑world tasks. You will practice comparing options, weighing quality, cost and speed, and thinking about deployment and privacy.",
+  "sections": [
+    {
+      "heading": "Identify Scenario Requirements",
+      "subheading": "Define what the task must achieve",
+      "paragraphs": [
+        "Start by listing the measurable goals of the scenario. Ask questions like: What accuracy is needed? How fast must the response be? Are there limits on data size or privacy?",
+        "Clear requirements act as a checklist that guides every later decision about models and infrastructure."
+      ],
+      "example": {
+        "title": "Choosing a model for a school tutoring bot",
+        "content": "A tutoring bot must answer subject questions with at least 90% accuracy, respond within 2 seconds, and keep student data on a secure school server. These requirements shape the model choice."
+      }
+    },
+    {
+      "heading": "Compare Model Options",
+      "subheading": "Look at strengths and limits of each AI architecture",
+      "paragraphs": [
+        "List possible models such as large language models, retrieval‑augmented generation, or specialized vision models. Note their typical performance, resource needs, and how they handle data.",
+        "Create a simple table that compares accuracy, cost per query, and latency for each option."
+      ],
+      "example": {
+        "title": "ChatGPT vs. Retrieval‑augmented generation for customer support",
+        "content": "ChatGPT offers fluent answers but may hallucinate. Retrieval‑augmented generation adds a document search step, improving factual accuracy while adding a small latency increase. The choice depends on the support team's need for correctness versus speed."
+      }
+    },
+    {
+      "heading": "Balance Quality, Cost, and Latency",
+      "subheading": "Measure trade‑offs for practical use",
+      "paragraphs": [
+        "Assign numbers to each requirement: e.g., target accuracy 95%, maximum cost $0.01 per request, latency under 500 ms. Compare each model against these numbers.",
+        "If a model meets quality but exceeds cost or latency, consider a smaller version or a quantized model."
+      ],
+      "example": {
+        "title": "Image analysis for product inspection",
+        "content": "A high‑resolution vision model gives 99% defect detection but costs $0.05 per image and takes 1 s. A lightweight model costs $0.01 and runs in 200 ms but detects only 90% of defects. The factory must decide which balance fits its budget and speed needs."
+      }
+    },
+    {
+      "heading": "Plan Deployment and Protect Privacy",
+      "subheading": "Decide where the model runs and how data is handled",
+      "paragraphs": [
+        "On‑device deployment keeps data local but limits model size. Cloud deployment allows larger models but requires secure transmission and compliance with privacy laws.",
+        "Consider regulations such as GDPR or COPPA when the data includes personal information."
+      ],
+      "example": {
+        "title": "Personal assistant on a smartphone vs. cloud service",
+        "content": "Running the assistant on the phone avoids sending voice recordings to the internet, protecting privacy, but the model must be small. A cloud service can use a larger model for better understanding but must encrypt data and obtain user consent."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Model Choice Exercise",
+    "instruction": "Pick one of the following scenarios: education tutor, customer support chat, document summarizer, or image quality inspector. Write down three measurable requirements (e.g., accuracy, cost, latency) and choose the model that best meets them. Explain your choice in two sentences."
+  },
+  "keyTakeaways": [
+    "Clear, measurable requirements guide every model‑selection decision.",
+    "Comparing models on accuracy, cost, and latency helps find the best trade‑off for the task.",
+    "Deployment location and privacy rules are essential factors when finalising the model choice."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the first step when choosing an AI model for a new real‑world scenario?",
+      "options": [
+        "List measurable goals and requirements such as accuracy, latency, and privacy",
+        "Pick the most popular model on the market",
+        "Deploy the model to the cloud before evaluating options",
+        "Ignore data size limits and focus only on speed"
+      ],
+      "answer": 0,
+      "explanation": "The lesson stresses that you should start by defining clear, measurable requirements; this checklist guides all later decisions."
+    },
+    {
+      "question": "Which model type adds a document‑search step to improve factual correctness in a customer‑support chat?",
+      "options": [
+        "A large language model used alone",
+        "A specialized vision model",
+        "Retrieval‑augmented generation",
+        "A quantized version of a language model"
+      ],
+      "answer": 2,
+      "explanation": "Retrieval‑augmented generation first searches relevant documents, then generates an answer, reducing hallucinations compared with a plain LLM."
+    },
+    {
+      "question": "If a model meets the target accuracy but exceeds the allowed cost per request, what is a recommended action?",
+      "options": [
+        "Increase the latency budget to lower cost",
+        "Switch to a larger, more expensive model",
+        "Ignore the cost constraint because accuracy is higher",
+        "Consider a smaller or quantized version of the model"
+      ],
+      "answer": 3,
+      "explanation": "The lesson suggests using a smaller or quantized model when cost or latency limits are violated while keeping acceptable quality."
+    },
+    {
+      "question": "Which deployment option keeps user data on the device and avoids sending it over the internet?",
+      "options": [
+        "Cloud deployment with encrypted transmission",
+        "On‑device deployment",
+        "Hybrid deployment that splits processing",
+        "Edge‑server deployment in a data center"
+      ],
+      "answer": 1,
+      "explanation": "On‑device deployment stores and processes data locally, providing the strongest privacy protection mentioned in the lesson."
+    },
+    {
+      "question": "In a factory that needs fast, cheap image inspection, which model choice best fits the constraints?",
+      "options": [
+        "A lightweight vision model costing $0.01 per image and running in 200 ms",
+        "A high‑resolution vision model costing $0.05 per image and taking 1 s",
+        "Retrieval‑augmented generation applied to images",
+        "A large language model fine‑tuned for image tasks"
+      ],
+      "answer": 0,
+      "explanation": "The lightweight model meets the budget and speed requirements, even though its defect‑detection rate is lower, matching the trade‑off discussion."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
