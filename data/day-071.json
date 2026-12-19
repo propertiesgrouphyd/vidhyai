@@ -1,0 +1,141 @@
+{
+  "day": 71,
+  "courseDate": "2026-12-14",
+  "publishAt": "2026-12-14T06:00:00+05:30",
+  "title": "What Is Machine Learning?",
+  "introduction": "Machine Learning lets computers find useful patterns in data instead of following only fixed instructions. It is a core part of modern AI and helps solve many real‑world problems.",
+  "sections": [
+    {
+      "heading": "Defining Machine Learning",
+      "subheading": "Learning patterns from data",
+      "paragraphs": [
+        "Machine Learning (ML) is a method where computers improve their performance on a task by learning from examples, not by being programmed step by step.",
+        "The system discovers relationships in the data and uses them to make predictions or decisions on new, unseen data."
+      ],
+      "example": {
+        "title": "Spam Email Filter",
+        "content": "An email service trains a model on many emails labeled as spam or not. The model learns patterns like certain words or links and can then flag new spam messages automatically."
+      }
+    },
+    {
+      "heading": "Machine Learning and Artificial Intelligence",
+      "subheading": "How ML fits inside AI",
+      "paragraphs": [
+        "Artificial Intelligence is the broad goal of making machines act intelligently. Machine Learning is one technique to achieve AI by letting machines learn from data.",
+        "While AI includes rule‑based systems, expert systems, and robotics, ML provides the data‑driven approach that powers many modern AI applications."
+      ],
+      "example": {
+        "title": "Voice Assistant",
+        "content": "A voice assistant uses ML to understand spoken words. It learns from thousands of voice recordings to recognize different accents and respond appropriately."
+      }
+    },
+    {
+      "heading": "Rule‑Based Programming vs Learning from Data",
+      "subheading": "Explicit rules compared to data‑driven models",
+      "paragraphs": [
+        "In rule‑based programming, a developer writes exact conditions for every possible situation. This works well for simple, predictable tasks.",
+        "In ML, the system creates its own rules by analyzing data, which makes it adaptable to complex or changing environments."
+      ],
+      "example": {
+        "title": "Temperature Control",
+        "content": "A rule‑based thermostat might turn heating on at 68°F. An ML thermostat learns the homeowner's habits and adjusts temperature automatically for comfort and energy saving."
+      }
+    },
+    {
+      "heading": "When to Use Machine Learning",
+      "subheading": "Problems that benefit from learning",
+      "paragraphs": [
+        "ML is useful when patterns are hidden, data is abundant, and rules are hard to write manually.",
+        "Typical tasks include classification (spam detection), regression (price prediction), and recommendation (movie suggestions)."
+      ],
+      "example": {
+        "title": "Predicting House Prices",
+        "content": "A real‑estate company feeds past sales data into an ML model. The model learns how location, size, and age affect price and can estimate values for new listings."
+      }
+    },
+    {
+      "heading": "Basic Machine Learning Workflow",
+      "subheading": "Steps from data to model",
+      "paragraphs": [
+        "The workflow starts with collecting and cleaning data, then splitting it into training and testing sets. Next, a model is chosen and trained on the training data. Finally, the model is evaluated on test data and refined as needed."
+      ],
+      "example": {
+        "title": "Simple Linear Regression Project",
+        "content": "A student gathers data on study hours and test scores, splits the data, trains a linear regression model, and checks how well the model predicts scores for new study hours."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Identify a Machine Learning Problem",
+    "instruction": "Think of a daily activity that could be improved by learning from data (for example, predicting traffic or recommending recipes). Write a short description of the problem and what data you could use."
+  },
+  "keyTakeaways": [
+    "Machine Learning enables computers to learn patterns from data instead of following only fixed rules.",
+    "ML is a key technique within the broader field of Artificial Intelligence.",
+    "Rule‑based systems use explicit instructions, while ML creates its own rules from data.",
+    "ML works best for problems with lots of data and hidden patterns, such as classification or prediction.",
+    "A typical ML workflow includes data collection, cleaning, training, testing, and model improvement."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the main difference between rule‑based programming and machine learning?",
+      "options": [
+        "Rule‑based uses explicit conditions written by a developer, while machine learning creates its own rules from data.",
+        "Rule‑based learns patterns from data, whereas machine learning follows fixed instructions.",
+        "Both approaches require large labeled datasets to work.",
+        "Both approaches rely on manually coding every possible situation."
+      ],
+      "answer": 0,
+      "explanation": "Rule‑based systems depend on hand‑written conditions, while machine learning discovers patterns automatically from data."
+    },
+    {
+      "question": "In the spam email filter example, what does the model learn to identify?",
+      "options": [
+        "The exact sender address of each email.",
+        "Patterns such as certain words or links that often appear in spam messages.",
+        "The time of day when emails are sent.",
+        "The size of the email attachment."
+      ],
+      "answer": 1,
+      "explanation": "The model is trained on labeled emails and learns which words, links, or other features are typical of spam."
+    },
+    {
+      "question": "Which sequence correctly describes the basic machine learning workflow?",
+      "options": [
+        "Train model → collect data → test model → clean data.",
+        "Collect and clean data → train model → split data → evaluate model.",
+        "Collect and clean data → split into training/testing sets → train model → evaluate model.",
+        "Split data → collect data → clean data → train model."
+      ],
+      "answer": 2,
+      "explanation": "The standard workflow starts with data collection and cleaning, then splitting, training, and finally evaluation."
+    },
+    {
+      "question": "Which situation is most suitable for applying machine learning?",
+      "options": [
+        "Calculating the sum of two numbers.",
+        "Turning a light on when a button is pressed.",
+        "Sorting a list of names alphabetically.",
+        "Detecting whether an email is spam when patterns are hidden and data is abundant."
+      ],
+      "answer": 3,
+      "explanation": "Spam detection involves hidden patterns and large amounts of labeled data, making it a good fit for machine learning."
+    },
+    {
+      "question": "How does machine learning relate to artificial intelligence?",
+      "options": [
+        "Machine learning is a subset of AI that enables systems to learn from data.",
+        "AI is a subset of machine learning that focuses only on robotics.",
+        "Machine learning and AI are unrelated fields.",
+        "AI only uses rule‑based systems and never uses machine learning."
+      ],
+      "answer": 0,
+      "explanation": "Machine learning provides a data‑driven way for AI systems to improve performance, making it a key technique within AI."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
