@@ -1,0 +1,130 @@
+{
+  "day": 72,
+  "courseDate": "2026-12-15",
+  "publishAt": "2026-12-15T06:00:00+05:30",
+  "title": "Features, Labels and Targets in Machine Learning",
+  "introduction": "In machine learning we turn real‑world problems into data that a computer can learn from. Knowing what features, labels and targets are helps you build useful models for both classification and regression.",
+  "sections": [
+    {
+      "heading": "Features – The Input Data",
+      "subheading": "Variables that describe each example",
+      "paragraphs": [
+        "Features are the pieces of information we give to a model. Each feature measures one aspect of the situation we want to study.",
+        "For example, when predicting house prices we might use size in square feet, number of bedrooms, and distance to the city centre as features."
+      ],
+      "example": {
+        "title": "House price example",
+        "content": "A dataset row could be: size=1500 sq ft, bedrooms=3, distance=5 km, price=250,000 USD."
+      }
+    },
+    {
+      "heading": "Labels – The Desired Output",
+      "subheading": "What the model should predict",
+      "paragraphs": [
+        "The label (also called the target) is the answer we want the model to learn.",
+        "In a classification problem the label is a category, while in a regression problem it is a number."
+      ],
+      "example": {
+        "title": "Email spam example",
+        "content": "Each email is labeled as 'spam' or 'not spam' based on its content."
+      }
+    },
+    {
+      "heading": "Turning Real Problems into Features and Labels",
+      "subheading": "Step‑by‑step conversion",
+      "paragraphs": [
+        "First list the information that can be measured for each case. Those become features.",
+        "Next decide what you want to predict; that becomes the label.",
+        "Finally arrange the data in a table where each row is an example and each column is a feature or the label."
+      ],
+      "example": {
+        "title": "Student performance example",
+        "content": "Features: hours studied, attendance rate, previous grade. Label: final exam pass (yes/no)."
+      }
+    },
+    {
+      "heading": "Classification vs Regression Targets",
+      "subheading": "Different kinds of prediction goals",
+      "paragraphs": [
+        "Classification targets are categories such as 'cat', 'dog', or 'bird'. The model chooses the most likely class.",
+        "Regression targets are continuous numbers like temperature, price, or weight. The model predicts a value.",
+        "Choosing the right type of target determines which algorithms and evaluation metrics to use."
+      ],
+      "example": {
+        "title": "Fruit type vs weight prediction",
+        "content": "If we want to identify fruit type, the target is a class (apple, banana, orange). If we want to predict fruit weight, the target is a numeric value in grams."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Identify Features and Label",
+    "instruction": "Take a simple scenario, such as predicting daily water usage at home. List three possible features and write what the label would be. Write your answer on paper."
+  },
+  "keyTakeaways": [
+    "Features are the input variables that describe each data point.",
+    "The label (or target) is the value the model tries to predict.",
+    "Classification targets are categories, while regression targets are numerical values."
+  ],
+  "mcqs": [
+    {
+      "question": "Which statement best describes a feature in machine learning?",
+      "options": [
+        "It is the value the model tries to predict.",
+        "It is an input variable that describes each example.",
+        "It is the algorithm used to train the model.",
+        "It is the metric used to evaluate model performance."
+      ],
+      "answer": 1,
+      "explanation": "A feature is an input variable that provides information about each data point, while the label is what the model predicts."
+    },
+    {
+      "question": "In the house price example, which column represents the label?",
+      "options": [
+        "size",
+        "bedrooms",
+        "distance",
+        "price"
+      ],
+      "answer": 3,
+      "explanation": "The label (or target) is the value we want to predict; in this case it is the house price."
+    },
+    {
+      "question": "Which of the following is an example of a classification target?",
+      "options": [
+        "Predicting tomorrow's temperature",
+        "Predicting fruit weight in grams",
+        "Labeling an email as 'spam' or 'not spam'",
+        "Estimating the price of a car"
+      ],
+      "answer": 2,
+      "explanation": "Classification targets are categorical, such as labeling an email as spam or not spam."
+    },
+    {
+      "question": "According to the step‑by‑step conversion process, what is the second step after listing measurable information?",
+      "options": [
+        "Arrange the data in a table",
+        "Decide what you want to predict",
+        "Train the machine‑learning model",
+        "Choose an evaluation metric"
+      ],
+      "answer": 1,
+      "explanation": "After identifying features, the next step is to decide the label (what you want the model to predict)."
+    },
+    {
+      "question": "Predicting whether a student passes the final exam (yes/no) is an example of which type of problem?",
+      "options": [
+        "Regression",
+        "Clustering",
+        "Classification",
+        "Dimensionality reduction"
+      ],
+      "answer": 2,
+      "explanation": "The output is a category (yes or no), so it is a classification problem."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
