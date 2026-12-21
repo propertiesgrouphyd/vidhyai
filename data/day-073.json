@@ -1,0 +1,129 @@
+{
+  "day": 73,
+  "courseDate": "2026-12-16",
+  "publishAt": "2026-12-16T06:00:00+05:30",
+  "title": "Understanding Classification: Predicting Categories",
+  "introduction": "Classification is a core task in machine learning where a model assigns data to one or more categories. Learning how it works helps you solve problems like spam detection, disease screening, and image recognition.",
+  "sections": [
+    {
+      "heading": "What is Classification?",
+      "subheading": "Turning data into category predictions",
+      "paragraphs": [
+        "Classification means teaching a computer to decide which group a piece of data belongs to. The groups are called classes or categories.",
+        "A classification model looks at the features of the input and outputs the most likely class.",
+        "The output can be a single label or a set of possible labels."
+      ],
+      "example": {
+        "title": "Email Spam Filter",
+        "content": "A model examines the words, sender address, and links in an email. It then predicts whether the email belongs to the \"spam\" class or the \"not spam\" class."
+      }
+    },
+    {
+      "heading": "Binary Classification",
+      "subheading": "Two possible outcomes",
+      "paragraphs": [
+        "Binary classification deals with problems that have exactly two classes, such as yes/no or true/false.",
+        "The model learns from examples of both classes and then decides which side a new example falls on."
+      ],
+      "example": {
+        "title": "Disease Screening Test",
+        "content": "A medical test looks at patient data and predicts whether a person is \"diseased\" or \"healthy\" based on the learned patterns."
+      }
+    },
+    {
+      "heading": "Multiclass Classification",
+      "subheading": "More than two categories",
+      "paragraphs": [
+        "Multiclass classification handles three or more classes, like recognizing different animal species.",
+        "The model compares the input to each class and selects the one with the highest confidence."
+      ],
+      "example": {
+        "title": "Handwritten Digit Recognition",
+        "content": "A system receives an image of a handwritten number and predicts which digit (0‑9) it represents, choosing from ten possible classes."
+      }
+    },
+    {
+      "heading": "Classes and Probabilities",
+      "subheading": "Understanding model confidence",
+      "paragraphs": [
+        "Besides giving a class label, many models also output a probability for each class, showing how confident they are.",
+        "Higher probability means the model is more sure about that class, but the final decision is still the class with the highest score."
+      ],
+      "example": {
+        "title": "Weather Forecast Categories",
+        "content": "A model predicts the chance of \"sunny\", \"cloudy\", or \"rainy\" tomorrow. It might give probabilities like 60% sunny, 30% cloudy, 10% rainy, and selects \"sunny\" as the forecast."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Label Simple Messages",
+    "instruction": "Take a short list of five text messages. For each message, decide if it is \"spam\" or \"not spam\" based on its content. Write your label next to each message."
+  },
+  "keyTakeaways": [
+    "Classification assigns data to predefined categories using learned patterns.",
+    "Binary classification has two classes, while multiclass classification handles three or more.",
+    "Model outputs often include probabilities that show confidence for each possible class."
+  ],
+  "mcqs": [
+    {
+      "question": "What does a classification model primarily output for a given input?",
+      "options": [
+        "A numeric value representing distance",
+        "The most likely class label",
+        "A set of unrelated words",
+        "A time series forecast"
+      ],
+      "answer": 1,
+      "explanation": "A classification model examines the input features and returns the class it believes best fits the data, i.e., the most likely class label."
+    },
+    {
+      "question": "Which of the following is an example of binary classification?",
+      "options": [
+        "Spam detection (spam vs. not spam)",
+        "Handwritten digit recognition (0‑9)",
+        "Weather forecast categories (sunny, cloudy, rainy)",
+        "Animal species identification (cat, dog, horse, etc.)"
+      ],
+      "answer": 0,
+      "explanation": "Spam detection involves only two possible outcomes—spam or not spam—so it is a binary classification problem."
+    },
+    {
+      "question": "In multiclass classification, how does the model decide the final prediction?",
+      "options": [
+        "It randomly picks a class",
+        "It chooses the class with the lowest loss",
+        "It selects the class with the highest confidence or probability",
+        "It outputs all classes equally"
+      ],
+      "answer": 2,
+      "explanation": "The model computes a confidence (or probability) for each class and selects the one with the highest value as the final prediction."
+    },
+    {
+      "question": "Which statement about class probabilities is true?",
+      "options": [
+        "Higher probability means the model is less sure",
+        "Probabilities are always integers",
+        "Probabilities are not provided by any model",
+        "The class with the highest probability is chosen as the final label"
+      ],
+      "answer": 3,
+      "explanation": "When a model provides probabilities for each class, the class with the highest probability is taken as the predicted label."
+    },
+    {
+      "question": "A weather model predicts 60% sunny, 30% cloudy, and 10% rainy for tomorrow. Which category will be reported as the forecast?",
+      "options": [
+        "Cloudy",
+        "Rainy",
+        "Sunny",
+        "No forecast"
+      ],
+      "answer": 2,
+      "explanation": "The forecast selects the class with the highest probability, which is \"sunny\" at 60%."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
