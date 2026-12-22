@@ -1,0 +1,141 @@
+{
+  "day": 74,
+  "courseDate": "2026-12-17",
+  "publishAt": "2026-12-17T06:00:00+05:30",
+  "title": "Regression: Predicting Numerical Values",
+  "introduction": "Regression is a machine learning task that predicts numbers. It helps us estimate values like house prices, sales, or temperature, turning data into useful forecasts.",
+  "sections": [
+    {
+      "heading": "What is Regression?",
+      "subheading": "Predicting numbers instead of categories",
+      "paragraphs": [
+        "Regression is a type of machine learning where the output is a continuous number. It learns from past data to estimate values for new situations.",
+        "Unlike classification, which assigns labels, regression gives a specific numeric prediction."
+      ],
+      "example": {
+        "title": "House price prediction",
+        "content": "A model uses past house sales, including size and location, to estimate the price of a new house."
+      }
+    },
+    {
+      "heading": "Identifying Regression Problems",
+      "subheading": "When to use regression in real life",
+      "paragraphs": [
+        "If the goal is to predict a quantity such as sales amount, temperature, or demand, the problem is a regression task.",
+        "Look for a target variable that can take any value within a range, not just a fixed set of categories."
+      ],
+      "example": {
+        "title": "Monthly sales forecasting",
+        "content": "A retailer analyzes sales from the last year to predict the total sales for the next month."
+      }
+    },
+    {
+      "heading": "Regression vs Classification",
+      "subheading": "Continuous values versus discrete labels",
+      "paragraphs": [
+        "Classification assigns items to groups like 'spam' or 'not spam'. Regression outputs a number like 23.7.",
+        "The key difference is that regression deals with continuous numerical targets, while classification deals with categorical targets."
+      ],
+      "example": {
+        "title": "Temperature prediction vs weather type",
+        "content": "Predicting tomorrow's temperature (e.g., 22.3°C) is regression, while predicting if it will rain is classification."
+      }
+    },
+    {
+      "heading": "Simple Linear Regression",
+      "subheading": "Fitting a straight line to data",
+      "paragraphs": [
+        "Linear regression finds the best straight line that connects input and output values.",
+        "The line is described by an equation y = mx + b, where m is the slope and b is the intercept."
+      ],
+      "example": {
+        "title": "Demand based on price",
+        "content": "If demand drops by 5 units for each $1 increase in price, the line helps estimate demand for any price point."
+      }
+    },
+    {
+      "heading": "Interpreting Regression Predictions",
+      "subheading": "Understanding the output number",
+      "paragraphs": [
+        "The model gives a single number as its prediction. This number is the estimated value for the input data.",
+        "You can use this value to make decisions, such as budgeting, planning, or setting prices."
+      ],
+      "example": {
+        "title": "Fuel efficiency estimate",
+        "content": "The model predicts a car will achieve 30 miles per gallon, indicating how far it can travel on one gallon of fuel."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Simple regression practice",
+    "instruction": "Take two columns of data (e.g., house size in square feet and price). Plot them on graph paper, draw the best fitting straight line, and use the line to estimate the price of a house with a size not in the table."
+  },
+  "keyTakeaways": [
+    "Regression predicts continuous numerical values, not categories.",
+    "Identify regression problems by looking for targets that can take any value within a range.",
+    "Linear regression uses a straight line (y = mx + b) to model the relationship between input and output.",
+    "Regression predictions can be interpreted directly as the estimated value for the given inputs."
+  ],
+  "mcqs": [
+    {
+      "question": "Which statement best describes regression in machine learning?",
+      "options": [
+        "It predicts continuous numerical values.",
+        "It assigns items to predefined categories.",
+        "It groups similar data points without labels.",
+        "It reduces the number of features in a dataset."
+      ],
+      "answer": 0,
+      "explanation": "Regression outputs a single continuous number, unlike classification which assigns categorical labels."
+    },
+    {
+      "question": "Which of the following situations is most appropriate for a regression model?",
+      "options": [
+        "Classifying emails as spam or not spam.",
+        "Forecasting next month's total sales amount.",
+        "Grouping customers into age brackets.",
+        "Detecting unusual network traffic patterns."
+      ],
+      "answer": 1,
+      "explanation": "Regression is used when the target is a quantity that can take any value within a range, such as sales amount."
+    },
+    {
+      "question": "What is the standard equation used for simple linear regression?",
+      "options": [
+        "y = mx + b",
+        "y = mx^2 + c",
+        "y = m/x + b",
+        "y = log(mx) + b"
+      ],
+      "answer": 0,
+      "explanation": "A simple linear regression line is expressed as y = mx + b, where m is the slope and b is the intercept."
+    },
+    {
+      "question": "A regression model predicts a car will achieve 30 miles per gallon. What does this number represent?",
+      "options": [
+        "The exact distance the car will travel on one gallon.",
+        "An estimated fuel efficiency for the given input features.",
+        "The maximum possible mileage the car can ever reach.",
+        "The size of the car's engine in liters."
+      ],
+      "answer": 1,
+      "explanation": "The model's output is an estimate of the car's fuel efficiency based on the input data, not an exact or maximum value."
+    },
+    {
+      "question": "In a demand‑price example, demand drops by 5 units for each $1 increase in price. What is the slope (m) of the regression line?",
+      "options": [
+        "+5",
+        "-5",
+        "0",
+        "1/5"
+      ],
+      "answer": 1,
+      "explanation": "The slope shows how demand changes with price; a decrease of 5 units per $1 increase gives a slope of -5."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
