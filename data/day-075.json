@@ -1,0 +1,127 @@
+{
+  "day": 75,
+  "courseDate": "2026-12-18",
+  "publishAt": "2026-12-18T06:00:00+05:30",
+  "title": "Linear Regression: The First Predictive Model",
+  "introduction": "Linear regression is a simple way to predict a number using a straight line. It helps us see how one thing changes when another thing changes, which is useful in many everyday decisions.",
+  "sections": [
+    {
+      "heading": "What Is Linear Regression?",
+      "subheading": "A simple model that connects inputs to a numeric outcome",
+      "paragraphs": [
+        "Linear regression draws a straight line through data points. The line shows the overall trend between an input (also called a feature) and a numeric result (the target).",
+        "The goal is to use this line to estimate the target for new inputs that we have not seen before."
+      ],
+      "example": {
+        "title": "Predicting Height from Age",
+        "content": "If we plot children's ages on the x‑axis and their heights on the y‑axis, a straight line can roughly show how height grows with age. We can then guess a child's height at any age using that line."
+      }
+    },
+    {
+      "heading": "Input Variables and the Target",
+      "subheading": "Understanding the feature we measure and the number we want to predict",
+      "paragraphs": [
+        "The input variable is the piece of information we know, such as the number of hours studied. The target is the value we want to predict, like the test score."
+      ],
+      "example": {
+        "title": "Study Hours and Test Scores",
+        "content": "We collect data: 2 hours of study → 70 points, 4 hours → 85 points, 6 hours → 95 points. Here, study hours are the input, test scores are the target."
+      }
+    },
+    {
+      "heading": "Coefficients and Intercept Explained",
+      "subheading": "Numbers that define the slope and starting point of the line",
+      "paragraphs": [
+        "The coefficient (or slope) tells us how much the target changes when the input increases by one unit. A larger coefficient means a steeper line.",
+        "The intercept is the point where the line crosses the y‑axis. It represents the predicted target when the input is zero."
+      ],
+      "example": {
+        "title": "Slope and Starting Score",
+        "content": "If the coefficient is 5, each extra hour of study adds about 5 points to the score. If the intercept is 60, a student who does not study at all is expected to score 60."
+      }
+    },
+    {
+      "heading": "Making a Prediction with a Simple Line",
+      "subheading": "Using the regression equation to estimate new values",
+      "paragraphs": [
+        "The regression line is written as: predicted target = intercept + (coefficient × input). To predict, we just plug the input value into this formula.",
+        "This works even if the exact data point was never observed, as long as the line reasonably fits the overall pattern."
+      ],
+      "example": {
+        "title": "Predicting a Score for 5 Study Hours",
+        "content": "Using intercept 60 and coefficient 5, the predicted score = 60 + (5 × 5) = 85 points for a student who studies 5 hours."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Draw and Predict",
+    "instruction": "Take a piece of paper, draw a simple x‑y graph, mark two points (e.g., 2 hours → 70 points and 6 hours → 90 points). Draw a straight line through them, find its slope and intercept, and then estimate the score for 4 hours of study using the line."
+  },
+  "keyTakeaways": [
+    "Linear regression fits a straight line to show how an input relates to a numeric target.",
+    "The coefficient (slope) shows how much the target changes per unit change in the input, while the intercept shows the starting value when the input is zero.",
+    "The regression equation (intercept + coefficient × input) lets us predict new values quickly."
+  ],
+  "mcqs": [
+    {
+      "question": "In a simple linear regression model, what does the coefficient represent?",
+      "options": [
+        "The slope of the line, indicating change in the target per unit change in the input",
+        "The point where the line crosses the y‑axis",
+        "The input variable itself",
+        "The predicted target value"
+      ],
+      "answer": 0,
+      "explanation": "The coefficient (or slope) tells how much the target changes when the input increases by one unit."
+    },
+    {
+      "question": "Using the regression equation with intercept 60 and coefficient 5, what is the predicted score for a student who studies 5 hours?",
+      "options": [
+        "80 points",
+        "85 points",
+        "90 points",
+        "95 points"
+      ],
+      "answer": 1,
+      "explanation": "Plugging into the formula: 60 + (5 × 5) = 85, so the predicted score is 85 points."
+    },
+    {
+      "question": "In the equation predicted_target = intercept + (coefficient × input), which term is the slope of the line?",
+      "options": [
+        "Intercept",
+        "Input",
+        "Coefficient",
+        "Predicted target"
+      ],
+      "answer": 2,
+      "explanation": "The coefficient multiplies the input and determines how steep the line is; it is the slope."
+    },
+    {
+      "question": "If you draw a straight line through the points (2, 70) and (6, 90), what is the slope of that line?",
+      "options": [
+        "2",
+        "4",
+        "10",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Slope = (90 - 70) / (6 - 2) = 20 / 4 = 5."
+    },
+    {
+      "question": "Why can linear regression be used to predict a target for an input value that was not in the original data set?",
+      "options": [
+        "Because the fitted line captures the overall trend between input and target",
+        "Because it memorizes each individual data point",
+        "Because it guesses randomly based on probability",
+        "Because it only works for inputs that were observed"
+      ],
+      "answer": 0,
+      "explanation": "The regression line represents the general relationship, allowing estimation for new inputs as long as the line fits the overall pattern."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
