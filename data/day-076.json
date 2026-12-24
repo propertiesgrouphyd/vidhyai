@@ -1,0 +1,128 @@
+{
+  "day": 76,
+  "courseDate": "2026-12-19",
+  "publishAt": "2026-12-19T06:00:00+05:30",
+  "title": "Understanding Logistic Regression for Classification",
+  "introduction": "Logistic regression is a basic yet powerful tool that helps us decide between two categories, such as yes or no, spam or not spam. It turns numbers into probabilities, making classification easy to understand.",
+  "sections": [
+    {
+      "heading": "What Is Logistic Regression?",
+      "subheading": "A simple model for predicting categories",
+      "paragraphs": [
+        "Logistic regression is a statistical method that predicts the chance of an outcome belonging to one of two groups. It works well when we only need a yes/no answer.",
+        "Instead of giving a straight line like linear regression, it produces a curved shape that maps any input to a value between 0 and 1."
+      ],
+      "example": {
+        "title": "Predicting Email Spam",
+        "content": "Imagine you have an email with features like the number of links and the presence of certain words. Logistic regression combines these features into a score, converts it to a probability, and tells you if the email is likely spam (probability > 0.5) or not."
+      }
+    },
+    {
+      "heading": "How Logistic Regression Uses Probability",
+      "subheading": "From scores to chances",
+      "paragraphs": [
+        "The core idea is the sigmoid function, which squeezes any number into a range from 0 to 1. This output is treated as the probability of belonging to the positive class.",
+        "A higher score means a higher probability, but the exact number is easy to interpret: 0.8 means an 80% chance of the event happening."
+      ],
+      "example": {
+        "title": "Probability of a Yes/No Survey",
+        "content": "Suppose a survey asks if a customer will buy a product. Logistic regression might give a score of 1.2, which the sigmoid turns into about 0.77. This means there is a 77% chance the customer will say yes."
+      }
+    },
+    {
+      "heading": "Decision Boundary and Threshold",
+      "subheading": "Turning probabilities into class labels",
+      "paragraphs": [
+        "After getting a probability, we need a rule to choose a class. The common rule is to use a threshold of 0.5: probabilities above 0.5 become class 1, below become class 0.",
+        "We can move the threshold higher or lower if we want to be more cautious about false positives or false negatives."
+      ],
+      "example": {
+        "title": "Classifying Tumor as Benign or Malignant",
+        "content": "A medical test gives a probability of 0.62 that a tumor is malignant. Using the 0.5 threshold, the model labels it as malignant. If the doctor wants fewer false alarms, they might raise the threshold to 0.7, changing the decision."
+      }
+    },
+    {
+      "heading": "Differences from Linear Regression",
+      "subheading": "Why we need a different approach for classification",
+      "paragraphs": [
+        "Linear regression predicts any real number, which can be less than 0 or greater than 1—values that do not make sense for probabilities. Logistic regression restricts outputs to the 0‑1 range.",
+        "Linear regression also assumes a straight‑line relationship, while logistic regression captures the S‑shaped curve needed for binary outcomes."
+      ],
+      "example": {
+        "title": "Predicting House Prices vs. Predicting Sale Success",
+        "content": "Linear regression can estimate a house price in dollars, but if we only want to know whether a house will sell within a month, logistic regression gives a probability of sale, which we then turn into \"yes\" or \"no\"."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Classify Using a Simple Threshold",
+    "instruction": "Look at the following probabilities: 0.68, 0.42, 0.81. Using the standard 0.5 threshold, write down the predicted class (1 for yes, 0 for no) for each probability."
+  },
+  "keyTakeaways": [
+    "Logistic regression converts any input into a probability between 0 and 1 using the sigmoid function.",
+    "A decision threshold (commonly 0.5) turns probabilities into clear class labels for binary classification.",
+    "Logistic regression is designed for classification, unlike linear regression which predicts unrestricted numeric values."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the main purpose of the sigmoid function in logistic regression?",
+      "options": [
+        "It converts the model's raw score into a probability between 0 and 1",
+        "It calculates the linear combination of input features",
+        "It sets the decision threshold for classification",
+        "It normalizes the input data"
+      ],
+      "answer": 0,
+      "explanation": "The sigmoid squashes any real‑valued score into the 0‑1 range, which is interpreted as a probability."
+    },
+    {
+      "question": "If a doctor raises the classification threshold from 0.5 to 0.7, what will happen to a case with a predicted probability of 0.62?",
+      "options": [
+        "It will still be labeled as positive (class 1)",
+        "It will be labeled as negative (class 0)",
+        "The probability will be changed to 0.7 automatically",
+        "The model must be retrained with new data"
+      ],
+      "answer": 1,
+      "explanation": "With a higher threshold, only probabilities above 0.7 are classified as positive; 0.62 falls below, so the case becomes negative."
+    },
+    {
+      "question": "Why is linear regression generally unsuitable for binary classification tasks?",
+      "options": [
+        "It requires categorical predictors only",
+        "It assumes a straight‑line relationship between variables",
+        "It can produce predictions less than 0 or greater than 1",
+        "It always uses a 0.5 decision threshold"
+      ],
+      "answer": 2,
+      "explanation": "Linear regression can output any real number, which may be outside the 0‑1 interval needed for probabilities."
+    },
+    {
+      "question": "Using the standard 0.5 threshold, what class labels (1 for yes, 0 for no) correspond to the probabilities 0.68, 0.42, and 0.81?",
+      "options": [
+        "1, 0, 1",
+        "0, 1, 0",
+        "1, 1, 0",
+        "0, 0, 1"
+      ],
+      "answer": 0,
+      "explanation": "Each probability above 0.5 is assigned class 1 and each below 0.5 is assigned class 0, giving 1,0,1."
+    },
+    {
+      "question": "A logistic model outputs a probability of 0.77 for a customer buying a product. What does this number represent?",
+      "options": [
+        "The model is 77% confident overall",
+        "There is a 77% chance the customer will buy the product",
+        "The decision threshold should be set to 0.77",
+        "The probability indicates a 77% chance of the negative class"
+      ],
+      "answer": 1,
+      "explanation": "A probability of 0.77 means there is a 77% likelihood that the event (customer buying) will occur."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
