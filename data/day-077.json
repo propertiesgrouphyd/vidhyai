@@ -1,0 +1,128 @@
+{
+  "day": 77,
+  "courseDate": "2026-12-20",
+  "publishAt": "2026-12-20T06:00:00+05:30",
+  "title": "Understanding Decision Trees and Rule-Based Learning",
+  "introduction": "Decision trees turn data into a clear set of questions that lead to a prediction. They are easy to see and understand, making them a popular tool for many problems.",
+  "sections": [
+    {
+      "heading": "What Is a Decision Tree?",
+      "subheading": "A visual model that makes decisions step by step",
+      "paragraphs": [
+        "A decision tree is a flow‑chart like model. Each step asks a simple question about the data and follows a branch based on the answer.",
+        "The path from the top of the tree to a leaf gives the final prediction or classification."
+      ],
+      "example": {
+        "title": "Simple Weather Decision Tree",
+        "content": "Imagine a tree that first asks: Is it raining? If yes, go to the left branch and ask: Is it windy? If both are yes, the leaf says \"Stay indoors\". Otherwise the leaf says \"Take an umbrella\"."
+      }
+    },
+    {
+      "heading": "Parts of a Tree: Nodes, Branches, and Leaves",
+      "subheading": "How the tree is built from questions to outcomes",
+      "paragraphs": [
+        "A node is a point where the tree asks a question about a feature. Branches are the possible answers that lead to the next node or leaf. Leaves are the final outcomes, such as a class label.",
+        "Each split tries to separate the data into more similar groups, making the final decision clearer."
+      ],
+      "example": {
+        "title": "Node and Branch Example",
+        "content": "In a tree that classifies fruits, a node might ask: Is the fruit red? The \"yes\" branch leads to another node asking: Is it small? The \"no\" branch goes directly to a leaf labeled \"Apple\"."
+      }
+    },
+    {
+      "heading": "Making Decisions with Features",
+      "subheading": "Using data attributes to split the tree",
+      "paragraphs": [
+        "Features are the measurable properties of the data, like age, income, or temperature. The tree selects the feature that best separates the classes at each node.",
+        "The chosen feature creates the most informative split, reducing uncertainty about the final class."
+      ],
+      "example": {
+        "title": "Feature Split Example",
+        "content": "For a loan approval tree, the first node might use the feature \"Credit Score > 700?\". Applicants with scores above 700 go left to a node about \"Income > $50k?\", while others go right to a leaf \"Reject\"."
+      }
+    },
+    {
+      "heading": "Strengths and Limitations of Decision Trees",
+      "subheading": "Why trees are useful and where they struggle",
+      "paragraphs": [
+        "Strengths: Trees are easy to visualize, interpret, and explain to non‑technical people. They handle both numerical and categorical data without much preprocessing.",
+        "Limitations: Trees can become very deep and overfit the training data, making them perform poorly on new data. Small changes in data can also change the tree structure dramatically."
+      ],
+      "example": {
+        "title": "Interpretability vs Overfitting",
+        "content": "A shallow tree with only two levels may correctly classify most customers but miss subtle patterns. A deep tree with many levels may fit every training example perfectly but fail on future customers."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Build Your Own Mini Decision Tree",
+    "instruction": "Write down three yes/no questions about your daily routine (e.g., \"Is it weekend?\", \"Do I have a meeting?\"). Draw a simple tree on paper that leads to two outcomes: \"Work from home\" or \"Go to office\". Follow the branches based on your answers."
+  },
+  "keyTakeaways": [
+    "Decision trees turn data into a series of simple, understandable questions.",
+    "Nodes ask about features, branches follow answers, and leaves give the final prediction.",
+    "Trees are easy to interpret but can overfit if they become too deep."
+  ],
+  "mcqs": [
+    {
+      "question": "In a decision tree, what does a leaf represent?",
+      "options": [
+        "The final outcome or class label",
+        "A question about a feature",
+        "A possible answer leading to another node",
+        "The feature used for splitting"
+      ],
+      "answer": 0,
+      "explanation": "A leaf is the end point of a branch that provides the final prediction or class label."
+    },
+    {
+      "question": "Which of the following is listed as a limitation of decision trees?",
+      "options": [
+        "They are easy to visualize",
+        "They handle categorical data without preprocessing",
+        "They can become very deep and overfit the training data",
+        "They require extensive data scaling"
+      ],
+      "answer": 2,
+      "explanation": "A major limitation is that deep trees may overfit, capturing noise in the training set and performing poorly on new data."
+    },
+    {
+      "question": "According to the simple weather decision tree, what is the prediction when it is raining but not windy?",
+      "options": [
+        "Stay indoors",
+        "Take an umbrella",
+        "Cancel all plans",
+        "No prediction is made"
+      ],
+      "answer": 1,
+      "explanation": "The tree follows the \"yes\" branch for rain, then the \"no\" branch for wind, leading to the leaf that says \"Take an umbrella\"."
+    },
+    {
+      "question": "When a decision tree selects a feature at a node, what is it trying to achieve?",
+      "options": [
+        "Create the largest number of branches",
+        "Make the most informative split that reduces uncertainty",
+        "Minimize the total number of leaves",
+        "Choose the feature that appears first alphabetically"
+      ],
+      "answer": 1,
+      "explanation": "The chosen feature should produce the most informative split, separating the data into more similar groups."
+    },
+    {
+      "question": "Why might a very deep decision tree perform poorly on unseen data?",
+      "options": [
+        "It has too many leaves",
+        "It uses too many features",
+        "It cannot handle categorical variables",
+        "It memorizes the training data, leading to overfitting"
+      ],
+      "answer": 3,
+      "explanation": "A deep tree can memorize every training example, which reduces its ability to generalize to new instances, a problem known as overfitting."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
