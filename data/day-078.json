@@ -1,0 +1,129 @@
+{
+  "day": 78,
+  "courseDate": "2026-12-21",
+  "publishAt": "2026-12-21T06:00:00+05:30",
+  "title": "Understanding K-Nearest Neighbors (KNN)",
+  "introduction": "K-Nearest Neighbors is an easy-to-understand algorithm that makes predictions by looking at the most similar past examples. It helps us see how simple ideas of distance and similarity can solve real problems.",
+  "sections": [
+    {
+      "example": {
+        "content": "Imagine you have three fruits with sweetness scores: Apple (7), Banana (4), and Cherry (6). If a new fruit scores 6.5, KNN looks at the closest scores (Cherry 6 and Apple 7) to guess the new fruit is sweet like an Apple.",
+        "title": "Finding the nearest fruit"
+      },
+      "heading": "What is K-Nearest Neighbors?",
+      "paragraphs": [
+        "KNN is a method that looks at the closest data points to a new item and lets them vote on the answer. It works for both numbers and categories.",
+        "The algorithm does not need a complex model; it simply stores the training data and uses it when a new query arrives."
+      ],
+      "subheading": "A simple way to predict using nearby examples"
+    },
+    {
+      "example": {
+        "content": "For points A(1,2) and B(4,6), the Euclidean distance is sqrt((4-1)^2+(6-2)^2)=5. This number shows how far apart they are on a grid.",
+        "title": "Distance between two points"
+      },
+      "heading": "Measuring Similarity with Distance",
+      "paragraphs": [
+        "Distance tells us how far apart two points are. The most common distance is Euclidean, which is like measuring with a ruler in a straight line.",
+        "A smaller distance means higher similarity, so the nearest points are the most alike."
+      ],
+      "subheading": "How we decide which examples are close"
+    },
+    {
+      "example": {
+        "content": "With three nearby colors Red, Red, Blue, K=1 would pick Red (the single nearest), K=3 would see two Reds and one Blue and still choose Red, but if the neighbors were Red, Blue, Blue, K=3 would choose Blue, showing how K changes the result.",
+        "title": "Effect of different K values"
+      },
+      "heading": "Choosing the Right K",
+      "paragraphs": [
+        "K is the number of nearby points the algorithm looks at. A small K (like 1) can be noisy, while a large K smooths out details.",
+        "Selecting K is a balance: too small may overfit, too large may ignore important patterns."
+      ],
+      "subheading": "Why the number of neighbors matters"
+    },
+    {
+      "example": {
+        "content": "Suppose we have animals labeled by habitat: Frog (wet), Lizard (dry), Salamander (wet). A new creature has features close to Frog and Salamander. With K=3, the votes are two wet and one dry, so we predict the new animal lives in a wet habitat.",
+        "title": "Classifying a new animal"
+      },
+      "heading": "Making a Prediction",
+      "paragraphs": [
+        "To classify, we find the K nearest stored examples and let them vote for the most common class.",
+        "The class with the most votes becomes the prediction for the new item."
+      ],
+      "subheading": "Using KNN to classify a new item"
+    }
+  ],
+  "practice": {
+    "instruction": "Given points A(2,3) and B(5,1) and a new point C(3,2), compute the Euclidean distance from C to A and to B, then state which point is the nearest neighbor to C.",
+    "title": "Calculate the nearest neighbor"
+  },
+  "keyTakeaways": [
+    "KNN predicts by looking at the closest stored examples.",
+    "Distance measures similarity; smaller distance means more alike.",
+    "The choice of K influences accuracy and stability of predictions.",
+    "KNN works well for simple problems but can struggle with high‑dimensional data or when distance is not meaningful."
+  ],
+  "mcqs": [
+    {
+      "question": "How does the K-Nearest Neighbors algorithm make a prediction for a new item?",
+      "options": [
+        "It builds a complex model using gradient descent.",
+        "It stores all training examples and lets the nearest ones vote.",
+        "It transforms the data into the frequency domain.",
+        "It creates a decision tree from the data."
+      ],
+      "answer": 1,
+      "explanation": "KNN does not build a separate model; it keeps the training data and predicts by looking at the closest neighbors and using their labels."
+    },
+    {
+      "question": "What does a smaller Euclidean distance between two points indicate?",
+      "options": [
+        "The points are more similar.",
+        "The points are less similar.",
+        "Distance has no meaning for similarity.",
+        "The points are far apart."
+      ],
+      "answer": 0,
+      "explanation": "In Euclidean space, a smaller distance means the points are closer together, which the lesson describes as higher similarity."
+    },
+    {
+      "question": "If the three nearest neighbors are Red, Blue, Blue and K = 3, what class will KNN predict?",
+      "options": [
+        "Red",
+        "Blue",
+        "A tie between Red and Blue",
+        "No prediction can be made"
+      ],
+      "answer": 1,
+      "explanation": "With K = 3, the votes are two Blues and one Red, so the majority class is Blue."
+    },
+    {
+      "question": "What is a common drawback of using a very large K value in KNN?",
+      "options": [
+        "It may ignore local patterns in the data.",
+        "It reduces the computational cost of prediction.",
+        "It can cause the model to overfit the training data.",
+        "It makes the algorithm faster to train."
+      ],
+      "answer": 0,
+      "explanation": "A large K smooths the decision boundary, which can hide important local structure and lead to under‑fitting."
+    },
+    {
+      "question": "Why does KNN often struggle with high‑dimensional data?",
+      "options": [
+        "Because distance calculations become faster.",
+        "Because more dimensions always improve similarity measures.",
+        "Because distances become less meaningful as dimensions increase.",
+        "Because it requires less memory in high dimensions."
+      ],
+      "answer": 2,
+      "explanation": "In many dimensions, points tend to be almost equally far apart, making Euclidean distance a poor indicator of similarity."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
