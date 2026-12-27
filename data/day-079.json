@@ -1,0 +1,140 @@
+{
+  "day": 79,
+  "courseDate": "2026-12-22",
+  "publishAt": "2026-12-22T06:00:00+05:30",
+  "title": "Understanding Machine Learning Evaluation Metrics",
+  "introduction": "Evaluating a machine learning model tells us how well it works and whether it is ready for real‑world use. This lesson explains the most common metrics for classification and regression in simple terms.",
+  "sections": [
+    {
+      "heading": "The Need for Evaluation",
+      "subheading": "Why we measure model performance",
+      "paragraphs": [
+        "A model can look good on training data but fail on new data. Evaluation metrics give an objective way to compare models and detect problems such as over‑fitting.",
+        "Choosing the right metric helps us decide if a model meets the goals of the problem, like minimizing false alarms or maximizing correct predictions."
+      ],
+      "example": {
+        "title": "Spam filter test",
+        "content": "A spam filter is run on 100 emails. We count how many emails it correctly labels as spam or not spam. The counts are then used to compute metrics that show the filter's usefulness."
+      }
+    },
+    {
+      "heading": "Accuracy",
+      "subheading": "Overall correctness of predictions",
+      "paragraphs": [
+        "Accuracy is the proportion of all predictions that the model gets right. It is calculated as (correct predictions) ÷ (total predictions).",
+        "Accuracy works well when the classes are balanced, meaning each class appears roughly the same number of times in the data."
+      ],
+      "example": {
+        "title": "Digit recognizer",
+        "content": "A model that reads handwritten digits is tested on 200 images. It correctly identifies 180 of them, giving an accuracy of 180/200 = 90%."
+      }
+    },
+    {
+      "heading": "Precision and Recall",
+      "subheading": "Balancing false positives and false negatives",
+      "paragraphs": [
+        "Precision measures how many of the items the model marked as positive are actually positive. It is (true positives) ÷ (true positives + false positives).",
+        "Recall measures how many of the actual positive items the model was able to find. It is (true positives) ÷ (true positives + false negatives)."
+      ],
+      "example": {
+        "title": "Medical disease test",
+        "content": "A test predicts disease presence. If it says 30 people are sick, but only 20 truly have the disease, precision is 20/30. If there are 25 sick people in total and the test finds 20, recall is 20/25."
+      }
+    },
+    {
+      "heading": "F1 Score",
+      "subheading": "Combining precision and recall into one number",
+      "paragraphs": [
+        "The F1 score is the harmonic mean of precision and recall. It gives a single value that balances both metrics, especially useful when we need to consider both false positives and false negatives.",
+        "A high F1 score means the model has both good precision and good recall. It is calculated as 2 × (precision × recall) ÷ (precision + recall)."
+      ],
+      "example": {
+        "title": "Search engine relevance",
+        "content": "A search engine returns 10 results for a query. 6 of them are relevant (true positives) and 4 are not (false positives). There are actually 8 relevant documents in total. Precision = 6/10, recall = 6/8, and the F1 score combines them into one score."
+      }
+    },
+    {
+      "heading": "Regression Metrics",
+      "subheading": "Measuring errors in continuous predictions",
+      "paragraphs": [
+        "Mean Absolute Error (MAE) is the average absolute difference between predicted values and true values. It tells us, on average, how far off the predictions are.",
+        "Root Mean Squared Error (RMSE) squares the errors before averaging and then takes the square root. It penalizes larger errors more than MAE, making it sensitive to outliers."
+      ],
+      "example": {
+        "title": "House price prediction",
+        "content": "A model predicts house prices. For five houses, the errors are $10k, $5k, $0, $15k, and $20k. MAE = (10+5+0+15+20)/5 = $10k. RMSE = sqrt[(10²+5²+0²+15²+20²)/5] ≈ $13.2k."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Compute basic metrics from a confusion matrix",
+    "instruction": "Given the following confusion matrix for a binary classifier: True Positive = 40, False Positive = 10, True Negative = 30, False Negative = 20. Calculate accuracy, precision, recall, and the F1 score using the formulas provided in the lesson."
+  },
+  "keyTakeaways": [
+    "Evaluation metrics tell us how well a model works and guide model selection.",
+    "Accuracy works best for balanced classes, while precision and recall are needed for imbalanced problems.",
+    "F1 score balances precision and recall, and MAE/RMSE measure error for regression tasks."
+  ],
+  "mcqs": [
+    {
+      "question": "Why can accuracy be misleading when the classes in a dataset are imbalanced?",
+      "options": [
+        "Because it counts only true positives.",
+        "Because it can be high even if the model misses many minority class instances.",
+        "Because it penalizes false negatives more than false positives.",
+        "Because it is the same as recall."
+      ],
+      "answer": 1,
+      "explanation": "When one class dominates, a model that always predicts the majority class gets many correct answers, giving a high accuracy while failing to detect the minority class."
+    },
+    {
+      "question": "Given TP=40, FP=10, TN=30, FN=20, what is the accuracy of the classifier?",
+      "options": [
+        "0.7",
+        "0.6",
+        "0.5",
+        "0.8"
+      ],
+      "answer": 0,
+      "explanation": "Accuracy = (TP + TN) / (TP + FP + TN + FN) = (40 + 30) / 100 = 70/100 = 0.7."
+    },
+    {
+      "question": "What type of mean is used to combine precision and recall into the F1 score?",
+      "options": [
+        "Arithmetic mean",
+        "Harmonic mean",
+        "Geometric mean",
+        "Maximum of the two"
+      ],
+      "answer": 1,
+      "explanation": "The F1 score is defined as 2 × (precision × recall) ÷ (precision + recall), which is the harmonic mean of precision and recall."
+    },
+    {
+      "question": "In the house‑price example, which metric is more affected by a few large prediction errors?",
+      "options": [
+        "Both metrics are affected equally",
+        "Mean Absolute Error (MAE)",
+        "Root Mean Squared Error (RMSE)",
+        "Neither metric"
+      ],
+      "answer": 2,
+      "explanation": "RMSE squares each error before averaging, so large errors increase the value more than they do for MAE, making RMSE more sensitive to outliers."
+    },
+    {
+      "question": "If a medical test designer wants to reduce the number of false alarms (false positives), which metric should be emphasized?",
+      "options": [
+        "Precision",
+        "Recall",
+        "Accuracy",
+        "F1 score"
+      ],
+      "answer": 0,
+      "explanation": "Precision = TP / (TP + FP) directly measures the proportion of positive predictions that are correct, so improving precision reduces false positives."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
