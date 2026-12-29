@@ -1,0 +1,140 @@
+{
+  "day": 80,
+  "courseDate": "2026-12-23",
+  "publishAt": "2026-12-23T06:00:00+05:30",
+  "title": "Machine Learning Mini Project: From Data to Evaluation",
+  "introduction": "In this lesson you will combine basic machine‑learning ideas into a small, complete project. Building a mini project helps you see how each step fits together, from defining a problem to checking how well the model works.",
+  "sections": [
+    {
+      "heading": "Define the Problem",
+      "subheading": "Clarify what you want the model to achieve",
+      "paragraphs": [
+        "Start by writing a clear, simple statement of the goal. Ask yourself what decision or prediction you need.",
+        "A well‑defined problem guides the choice of data, features, and model type."
+      ],
+      "example": {
+        "title": "Predicting House Prices",
+        "content": "You want a model that estimates the selling price of a house based on its size, location, and age."
+      }
+    },
+    {
+      "heading": "Identify Features and Target",
+      "subheading": "Select input variables and the output you want to predict",
+      "paragraphs": [
+        "Features are the pieces of information you give to the model, such as size, location, and age of a house. The target is the value you want the model to output, like the price.",
+        "Choosing relevant features improves model accuracy and keeps the project simple."
+      ],
+      "example": {
+        "title": "Features for House Price Prediction",
+        "content": "Features: square footage, number of bedrooms, neighborhood rating. Target: sale price in dollars."
+      }
+    },
+    {
+      "heading": "Prepare the Dataset",
+      "subheading": "Clean, format, and split the data for training and testing",
+      "paragraphs": [
+        "Remove missing values or obvious errors, and convert categorical data into numbers if needed. Then divide the data into a training set (about 80%) and a test set (about 20%).",
+        "A clean, well‑split dataset lets the model learn patterns without memorising the test data."
+      ],
+      "example": {
+        "title": "Splitting House Data",
+        "content": "From 500 house records, 400 are used to train the model and 100 are kept aside to evaluate its predictions."
+      }
+    },
+    {
+      "heading": "Select and Train a Simple Model",
+      "subheading": "Pick an algorithm and fit it to the training data",
+      "paragraphs": [
+        "For a regression problem like house price prediction, a linear regression model works well for a start. For classification, you might use a decision tree.",
+        "Training means the algorithm adjusts its internal parameters to minimise error on the training set."
+      ],
+      "example": {
+        "title": "Training Linear Regression",
+        "content": "Using the training data, the linear regression model learns coefficients for each feature to predict price."
+      }
+    },
+    {
+      "heading": "Make Predictions and Evaluate",
+      "subheading": "Test the model on new data and measure its performance",
+      "paragraphs": [
+        "Run the trained model on the test set to generate predictions. Compare these predictions to the actual values using metrics such as Mean Absolute Error (MAE) for regression or Accuracy for classification.",
+        "Evaluation tells you how well the model will work in real situations and highlights any limitations."
+      ],
+      "example": {
+        "title": "Evaluating House Price Model",
+        "content": "The model’s MAE on the test set is $12,000, meaning on average its predictions are $12,000 away from the true price."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Mini Project Sketch",
+    "instruction": "Write a one‑sentence problem statement, list three possible features, and decide if the task is classification or regression."
+  },
+  "keyTakeaways": [
+    "A clear problem definition guides all later steps in a machine‑learning project.",
+    "Choosing the right features and a clean dataset is essential for good model performance.",
+    "Training, predicting, and evaluating with appropriate metrics show how well the model works and where it may need improvement."
+  ],
+  "mcqs": [
+    {
+      "question": "Why is writing a clear problem statement important at the start of a machine‑learning project?",
+      "options": [
+        "It determines the programming language to use.",
+        "It guides the choice of data, features, and model type.",
+        "It automatically increases the size of the dataset.",
+        "It eliminates the need for any evaluation metric."
+      ],
+      "answer": 1,
+      "explanation": "A clear problem definition tells you what you need to predict, which in turn influences which data to collect, which features to select, and which model is appropriate."
+    },
+    {
+      "question": "In the house‑price prediction example, which item is the target variable?",
+      "options": [
+        "Square footage of the house",
+        "Number of bedrooms",
+        "Neighborhood rating",
+        "Sale price in dollars"
+      ],
+      "answer": 3,
+      "explanation": "The target is the value the model must output; in this case it is the house's sale price."
+    },
+    {
+      "question": "Which of the following is NOT a typical step when preparing a dataset for training?",
+      "options": [
+        "Removing missing values or obvious errors",
+        "Converting categorical data into numbers",
+        "Splitting the data into training and test sets",
+        "Adding random noise to the target values"
+      ],
+      "answer": 3,
+      "explanation": "Adding random noise to the target values would corrupt the data; cleaning, encoding, and splitting are standard preparation steps."
+    },
+    {
+      "question": "Which algorithm does the lesson suggest for a regression problem such as predicting house prices?",
+      "options": [
+        "Decision tree",
+        "Linear regression",
+        "K‑means clustering",
+        "Naïve Bayes"
+      ],
+      "answer": 1,
+      "explanation": "Linear regression is recommended as a simple and effective starting model for regression tasks like house‑price prediction."
+    },
+    {
+      "question": "If a model’s Mean Absolute Error (MAE) on the test set is $12,000, what does this tell you?",
+      "options": [
+        "The model predicts prices exactly.",
+        "On average, the predictions are $12,000 away from the true price.",
+        "The model’s accuracy is 12%.",
+        "MAE cannot be used to evaluate this model."
+      ],
+      "answer": 1,
+      "explanation": "MAE measures the average absolute difference between predicted and actual values; an MAE of $12,000 means predictions differ from true prices by that amount on average."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
