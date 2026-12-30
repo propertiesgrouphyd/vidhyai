@@ -1,0 +1,129 @@
+{
+  "day": 81,
+  "courseDate": "2026-12-24",
+  "publishAt": "2026-12-24T06:00:00+05:30",
+  "title": "Loss Functions: Measuring Model Error",
+  "introduction": "In machine learning we need a way to see how far a model’s predictions are from the correct answers. Loss functions give us that measurement and help the model improve.",
+  "sections": [
+    {
+      "heading": "Understanding Model Error",
+      "subheading": "How predictions differ from true values",
+      "paragraphs": [
+        "Model error is the difference between what the model predicts and the actual target value.",
+        "A small error means the prediction is close to the truth, while a large error shows a big miss."
+      ],
+      "example": {
+        "title": "Predicting House Prices",
+        "content": "If the model predicts $250,000 but the real price is $260,000, the error is $10,000."
+      }
+    },
+    {
+      "heading": "Purpose of a Loss Function",
+      "subheading": "Turning errors into a single number to guide learning",
+      "paragraphs": [
+        "A loss function combines all individual errors into one number called loss.",
+        "This single number tells us how well the model is doing overall."
+      ],
+      "example": {
+        "title": "Summing Errors",
+        "content": "For three predictions with errors 2, -1, and 3, a simple loss could be |2|+|‑1|+|3| = 6."
+      }
+    },
+    {
+      "heading": "Common Loss Functions",
+      "subheading": "Different problems need different ways to measure error",
+      "paragraphs": [
+        "Regression tasks often use Mean Squared Error (MSE) which squares each error before averaging.",
+        "Classification tasks may use Cross‑Entropy loss to measure how far predicted probabilities are from true classes.",
+        "Choosing the right loss matches the nature of the problem and leads to better learning."
+      ],
+      "example": {
+        "title": "Mean Squared Error for Regression",
+        "content": "Predictions: 3 and 5; Targets: 4 and 4. MSE = ((3‑4)² + (5‑4)²) / 2 = (1 + 1) / 2 = 1."
+      }
+    },
+    {
+      "heading": "Loss and Model Training",
+      "subheading": "Why minimizing loss improves the model",
+      "paragraphs": [
+        "During training, the algorithm adjusts model parameters to make the loss smaller.",
+        "When loss decreases, predictions become closer to the true values, meaning the model has learned."
+      ],
+      "example": {
+        "title": "Gradient Descent Step",
+        "content": "If the current loss is 8, the algorithm computes a gradient and changes the weights a little, resulting in a new loss of 6."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Calculate Simple Loss",
+    "instruction": "Pick three pairs of predicted and actual numbers, compute the absolute error for each pair, then find the average of those errors. Write down the average loss."
+  },
+  "keyTakeaways": [
+    "Loss functions turn many prediction errors into one clear number.",
+    "Different tasks use different loss functions, such as MSE for regression and cross‑entropy for classification.",
+    "Training aims to minimize loss, which gradually improves the model’s predictions."
+  ],
+  "mcqs": [
+    {
+      "question": "What is the main purpose of a loss function in machine learning?",
+      "options": [
+        "To combine all individual prediction errors into a single number that guides learning",
+        "To increase the number of errors during training",
+        "To replace the model's predictions with random values",
+        "To visualize data without affecting the model"
+      ],
+      "answer": 0,
+      "explanation": "A loss function aggregates the errors from each prediction into one scalar value, which the training algorithm tries to minimize."
+    },
+    {
+      "question": "Given predictions 2 and 6 with true targets 3 and 5, what is the Mean Squared Error (MSE)?",
+      "options": [
+        "0.5",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "MSE = ((2‑3)² + (6‑5)²) / 2 = (1 + 1) / 2 = 1."
+    },
+    {
+      "question": "Which loss function is most commonly used for classification problems?",
+      "options": [
+        "Mean Squared Error (MSE)",
+        "Cross‑Entropy loss",
+        "Mean Absolute Error",
+        "Hinge loss"
+      ],
+      "answer": 1,
+      "explanation": "Cross‑Entropy loss measures the difference between predicted class probabilities and the true class, making it suitable for classification."
+    },
+    {
+      "question": "If three prediction errors are 2, -1, and 3, what is the simple loss calculated by summing absolute errors?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Absolute errors are |2| + |-1| + |3| = 2 + 1 + 3 = 6."
+    },
+    {
+      "question": "During model training, a decreasing loss value most directly indicates that:",
+      "options": [
+        "The model is overfitting the training data",
+        "Predictions are becoming closer to the true values",
+        "The model parameters are being randomized",
+        "Loss is unrelated to model performance"
+      ],
+      "answer": 1,
+      "explanation": "When loss decreases, the model's predictions are improving and moving nearer to the actual targets."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
