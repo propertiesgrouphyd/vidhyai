@@ -1,0 +1,129 @@
+{
+  "day": 83,
+  "courseDate": "2026-12-26",
+  "publishAt": "2026-12-26T06:00:00+05:30",
+  "title": "Learning Rate and Training Steps",
+  "introduction": "In this lesson you will learn what a learning rate is, why its size matters, and how it affects the number of training steps needed for a model to converge.",
+  "sections": [
+    {
+      "heading": "What Is Learning Rate?",
+      "subheading": "The step size that guides model updates",
+      "paragraphs": [
+        "The learning rate is a number that tells an algorithm how far to move the model’s parameters after each calculation of the error.",
+        "A small learning rate makes tiny moves, while a large learning rate makes big jumps."
+      ],
+      "example": {
+        "title": "Choosing a learning rate for linear regression",
+        "content": "When fitting a line to data, a learning rate of 0.01 lets the slope adjust gradually, while 0.5 would change the slope too abruptly and miss the best fit."
+      }
+    },
+    {
+      "heading": "When Learning Rate Is Too Large",
+      "subheading": "Big steps can cause overshooting",
+      "paragraphs": [
+        "If the learning rate is too high, the model may jump over the optimal values and the error can increase.",
+        "The training process can become unstable and the loss may bounce up and down."
+      ],
+      "example": {
+        "title": "Diverging neural network",
+        "content": "Training a small neural network with a learning rate of 1.0 caused the loss to grow after each step instead of decreasing."
+      }
+    },
+    {
+      "heading": "When Learning Rate Is Too Small",
+      "subheading": "Tiny steps slow down learning",
+      "paragraphs": [
+        "A very small learning rate makes progress so slow that many training steps are needed to see improvement.",
+        "It can also cause the model to get stuck in a local minimum and never reach the best solution."
+      ],
+      "example": {
+        "title": "Slow training on MNIST",
+        "content": "Using a learning rate of 0.000001 on the MNIST digit dataset required thousands of epochs before the accuracy improved noticeably."
+      }
+    },
+    {
+      "heading": "Training Steps, Convergence, and Speed",
+      "subheading": "How many updates are needed for a model to settle",
+      "paragraphs": [
+        "Training steps are the number of times the model updates its parameters during learning.",
+        "Convergence means the loss stops changing significantly, indicating the model has learned as much as it can with the current settings.",
+        "A suitable learning rate helps the model converge faster, reducing the total training steps needed."
+      ],
+      "example": {
+        "title": "Learning rate vs. steps needed",
+        "content": "With a learning rate of 0.01, a model converged after about 500 steps, while a rate of 0.001 required roughly 2000 steps to reach similar loss."
+      }
+    }
+  ],
+  "practice": {
+    "title": "Experiment with Different Learning Rates",
+    "instruction": "Train a simple model (e.g., linear regression) three times using learning rates 0.001, 0.01, and 0.1. Record which learning rate reaches low error fastest without the loss increasing."
+  },
+  "keyTakeaways": [
+    "Learning rate controls how big each parameter update is during training.",
+    "Too large a learning rate can cause the model to diverge, while too small a rate makes learning very slow.",
+    "Choosing an appropriate learning rate helps the model converge in fewer training steps and speeds up learning."
+  ],
+  "mcqs": [
+    {
+      "question": "What does the learning rate control during model training?",
+      "options": [
+        "The size of each parameter update",
+        "The number of hidden layers",
+        "The type of loss function used",
+        "The amount of training data required"
+      ],
+      "answer": 0,
+      "explanation": "The learning rate determines how far the model’s parameters move after each error calculation."
+    },
+    {
+      "question": "If the learning rate is set too high, what is the most likely outcome?",
+      "options": [
+        "The loss decreases very quickly",
+        "Training stops after a few epochs",
+        "The loss increases and the model diverges",
+        "The model overfits the training data"
+      ],
+      "answer": 2,
+      "explanation": "A large learning rate makes big jumps that can overshoot the optimum, causing the loss to grow and the training to become unstable."
+    },
+    {
+      "question": "In the lesson example, a learning rate of 0.01 needed about 500 steps to converge, while 0.001 needed about 2000 steps. What does this demonstrate?",
+      "options": [
+        "Higher learning rates always give better accuracy",
+        "A suitable learning rate reduces the number of training steps",
+        "Lower learning rates prevent overfitting",
+        "Learning rate does not affect convergence speed"
+      ],
+      "answer": 1,
+      "explanation": "The example shows that an appropriate (larger) learning rate can reach similar loss with far fewer updates."
+    },
+    {
+      "question": "What problem can arise when the learning rate is extremely small?",
+      "options": [
+        "The model overshoots the optimal point",
+        "The model gets stuck in a local minimum",
+        "The gradients explode",
+        "The training data becomes corrupted"
+      ],
+      "answer": 1,
+      "explanation": "Very small steps may cause the optimizer to move so slowly that it remains in a local minimum and never reaches the best solution."
+    },
+    {
+      "question": "What does \"convergence\" mean in the context of training a model?",
+      "options": [
+        "The loss stops changing significantly",
+        "The loss becomes exactly zero",
+        "The model achieves 100% accuracy",
+        "The number of training samples doubles"
+      ],
+      "answer": 0,
+      "explanation": "Convergence indicates that further training does not noticeably reduce the loss, meaning the model has learned as much as it can with the current settings."
+    }
+  ],
+  "aiUpdate": {
+    "enabled": false,
+    "title": "AI Update",
+    "items": []
+  }
+}
